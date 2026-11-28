@@ -1,8 +1,10 @@
-
 ---
 import { characters } from "../data/characters";
 import { ClientRouter } from "astro:transitions";
 import AudioPlayer from "../components/AudioPlayer.astro";
+import CharacterCarousel from "../components/CharacterCarousel.astro";
+import CharacterIndex from "../components/CharacterIndex.astro";
+import ClickSparkles from "../components/ClickSparkles.astro";
 
 const title = "POPO'S LIBRARY";
 ---
@@ -12,132 +14,96 @@ const title = "POPO'S LIBRARY";
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>POPO'S LIBRARY</title>
-<ClientRouter />
+    <title>{title}</title>
+    <ClientRouter />
   </head>
 
   <body>
+
     <main class="archive">
 
       <nav class="top-nav">
-        <a href="/" class="back-link">← BACK TO ENTRANCE</a>
-        <span class="archive-label">PRIVATE COLLECTION · 001</span>
+
+        <a href="/" class="back-link">
+          ❮ BACK TO ENTRANCE
+        </a>
+
+        <h1 class="archive-title">
+          POPO'S LIBRARY
+        </h1>
+
+        <span class="archive-label">
+          {String(characters.length).padStart(2, "0")} RECORDS
+        </span>
+
       </nav>
-
-      <header class="archive-header">
-        <p class="eyebrow">WELCOME TO THE POPO'S LIBRARY</p>
-
-        <h1>POPO'S CHARACTER</h1>
-
-        <p class="subtitle">
-          A COLLECTION OF ORIGINAL CHARACTERS
-        </p>
-
-        <div class="ornament">
-          <span></span>
-          <span class="ornament-symbol">✦</span>
-          <span></span>
-        </div>
-      </header>
 
       <section class="collection">
 
-        <div class="section-heading">
-          <div>
-            <p class="section-label">THE COLLECTION</p>
-            <h2>Characters</h2>
-          </div>
+  <CharacterCarousel characters={characters} />
 
-          <span class="record-count">{String(characters.length).padStart(2, "0")} RECORDS</span>
-        </div>
+  <CharacterIndex characters={characters} />
 
-
-
-<div class="character-grid">
-
-  {characters.map((character) => (
-    <a href={`/characters/${character.id}/`} class="character-card">
-
-      <div class="character-image">
-        <img
-          src={character.image}
-          alt={character.name}
-          draggable="false"
-        />
-        <span class="image-number">NO. {character.number}</span>
-      </div>
-
-      <div class="character-info">
-        <h3>
-  {character.furigana ? (
-    <ruby>
-      {character.name}
-      <rt>{character.furigana}</rt>
-    </ruby>
-  ) : character.name}
-</h3>
-        {character.category && <p>{character.category}</p>}
-      </div>
-
-    </a>
-  ))}
-
-</div>
-
-
-      </section>
-
-      <footer>
-        <span>THE PRIVATE ARCHIVE</span>
-        <span>EST. 2026</span>
-      </footer>
+</section>
 
     </main>
 
-<script>
-  // 이미지 우클릭 및 드래그 방지
-  document.addEventListener("contextmenu", (event) => {
-    if (event.target instanceof HTMLImageElement) {
-      event.preventDefault();
-    }
-  });
+    <script>
+      document.addEventListener("contextmenu", (event) => {
+        if (event.target instanceof HTMLImageElement) {
+          event.preventDefault();
+        }
+      });
 
-  document.addEventListener("dragstart", (event) => {
-    if (event.target instanceof HTMLImageElement) {
-      event.preventDefault();
-    }
-  });
-</script>
+      document.addEventListener("dragstart", (event) => {
+        if (event.target instanceof HTMLImageElement) {
+          event.preventDefault();
+        }
+      });
+    </script>
 
-  <AudioPlayer />
-</body>
+    <AudioPlayer />
+<ClickSparkles />
+
+  </body>
 </html>
 
 <style>
-  * {
+  :global(*) {
     box-sizing: border-box;
+  }
+
+  html {
+    background: #21170f;
   }
 
   body {
     margin: 0;
-    min-height: 100vh;
+    min-height: 100svh;
     background: #e9dfcd;
     color: #392c20;
     font-family: Georgia, serif;
+    overflow-x: hidden;
+    animation: archiveFadeIn 0.7s ease both;
   }
 
   .archive {
-    width: min(100% - 48px, 1200px);
-    margin: 0 auto;
-    padding: 32px 0 24px;
+    width: 100%;
+    min-height: 100svh;
+    margin: 0;
+    padding: 0;
   }
 
   .top-nav {
-    display: flex;
-    justify-content: space-between;
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
     align-items: center;
-    padding-bottom: 18px;
+    min-height: 60px;
+    padding: 15px 30px;
     border-bottom: 1px solid #bca789;
+    background: #e9dfcd;
+    z-index: 10;
   }
 
   .back-link {
@@ -145,246 +111,137 @@ const title = "POPO'S LIBRARY";
     font-size: 10px;
     letter-spacing: 0.12em;
     text-decoration: none;
+    justify-self: start;
+    transition: color 0.2s ease;
+  }
+
+  .back-link:hover {
+    color: #392c20;
+  }
+
+  .archive-title {
+    margin: 0;
+    font-size: clamp(16px, 2vw, 25px);
+    font-weight: 400;
+    letter-spacing: 0.15em;
+    text-align: center;
   }
 
   .archive-label {
     color: #947b5d;
-    font-size: 9px;
+    font-size: 10px;
     letter-spacing: 0.15em;
-  }
-
-  .archive-header {
-    text-align: center;
-    padding: 85px 0 65px;
-    border-bottom: 1px solid #bca789;
-  }
-
-  .eyebrow {
-    color: #94734e;
-    font-size: 10px;
-    letter-spacing: 0.3em;
-  }
-
-  h1 {
-    margin: 20px 0 14px;
-    font-size: clamp(30px, 5vw, 54px);
-    font-weight: 400;
-    letter-spacing: 0.12em;
-  }
-
-  .subtitle {
-    color: #80694f;
-    font-size: 10px;
-    letter-spacing: 0.22em;
-  }
-
-  .ornament {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 14px;
-    margin-top: 30px;
-  }
-
-  .ornament span:not(.ornament-symbol) {
-    width: 55px;
-    height: 1px;
-    background: #bca789;
-  }
-
-  .ornament-symbol {
-    color: #a17d50;
-    font-size: 13px;
+    justify-self: end;
   }
 
   .collection {
-    padding: 55px 0 80px;
-  }
-
-  .section-heading {
-    display: flex;
-    justify-content: space-between;
-    align-items: end;
-    padding-bottom: 20px;
-    border-bottom: 1px solid #c9b89d;
-  }
-
-  .section-label {
-    margin: 0 0 8px;
-    color: #94734e;
-    font-size: 9px;
-    letter-spacing: 0.2em;
-  }
-
-  h2 {
+    width: 100%;
     margin: 0;
-    font-size: 27px;
-    font-weight: 400;
+    padding: 0;
   }
 
-  .record-count {
-    color: #947b5d;
-    font-size: 9px;
-    letter-spacing: 0.15em;
+  :global(img) {
+    -webkit-user-drag: none;
+    -webkit-user-select: none;
+    user-select: none;
   }
 
-  .empty-state {
-    padding: 100px 20px;
-    text-align: center;
+  @keyframes archiveFadeIn {
+    from {
+      opacity: 0;
+    }
+
+    to {
+      opacity: 1;
+    }
   }
-
-  .empty-icon {
-    margin-bottom: 20px;
-    color: #aa8d65;
-    font-size: 30px;
-  }
-
-  .empty-title {
-    color: #765b40;
-    font-size: 11px;
-    letter-spacing: 0.18em;
-  }
-
-  .empty-description {
-    margin-top: 12px;
-    color: #9b876d;
-    font-size: 12px;
-  }
-
-  footer {
-    display: flex;
-    justify-content: space-between;
-    padding-top: 18px;
-    border-top: 1px solid #bca789;
-    color: #947b5d;
-    font-size: 9px;
-    letter-spacing: 0.15em;
-  }
-
-.character-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 28px;
-  padding-top: 30px;
-}
-
-.character-card {
-  display: block;
-  color: inherit;
-  text-decoration: none;
-  border: 1px solid #c9b89d;
-  padding: 10px;
-  background: rgba(255, 250, 240, 0.35);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.character-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 8px 20px rgba(70, 48, 28, 0.12);
-}
-
-.character-image {
-  position: relative;
-  width: 100%;
-  aspect-ratio: 3 / 4;
-  overflow: hidden;
-  background: #d9cbb4;
-}
-
-.character-image img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
-}
-
-.image-number {
-  position: absolute;
-  left: 10px;
-  bottom: 10px;
-  padding: 5px 8px;
-  color: #fff4df;
-  background: rgba(48, 37, 29, 0.7);
-  font-size: 9px;
-  letter-spacing: 0.12em;
-}
-
-.character-info {
-  padding: 15px 5px 8px;
-  text-align: center;
-}
-
-.character-info h3 {
-  margin: 0;
-  font-size: 20px;
-  font-weight: 400;
-  letter-spacing: 0.05em;
-}
-
-.character-info p {
-  margin: 8px 0 0;
-  color: #947b5d;
-  font-size: 9px;
-  letter-spacing: 0.15em;
-}
 
   @media (max-width: 600px) {
-.character-grid {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 14px;
-}
-
-    .archive-header {
-      padding: 65px 0 50px;
+    .top-nav {
+      min-height: 55px;
+      padding: 12px;
+      gap: 8px;
     }
 
-    .collection {
-      padding-top: 40px;
+    .back-link {
+      font-size: 8px;
+      letter-spacing: 0.03em;
     }
 
-    .empty-state {
-      padding: 75px 10px;
+    .archive-title {
+      font-size: 14px;
+      letter-spacing: 0.08em;
+    }
+
+    .archive-label {
+      font-size: 8px;
+      letter-spacing: 0.05em;
     }
   }
 
-img {
-  -webkit-user-drag: none;
-  user-select: none;
-  -webkit-user-select: none;
-}
-ruby {
-  ruby-position: over;
-  ruby-align: center;
-}
-
-rt {
-  font-size: 0.35em;
-  font-weight: 400;
-  letter-spacing: 0.1em;
-  color: #94734e;
-}
-html {
-  background: #21170f;
-}
-
+  @media (prefers-reduced-motion: reduce) {
+    body {
+      animation: none;
+    }
+  }
+  /* Antique parchment UI */
 body {
-  animation: archiveFadeIn 1.2s ease-in-out both;
+  background:
+    repeating-linear-gradient(
+      115deg,
+      #79583f03 0px,
+      transparent 2px,
+      transparent 5px
+    ),
+    linear-gradient(
+      90deg,
+      #d9c5a6,
+      #f2e8d6 30%,
+      #f2e8d6 70%,
+      #d9c5a6
+    );
+  color: #493126;
 }
 
-@keyframes archiveFadeIn {
-  from {
-    opacity: 0;
-  }
-
-  to {
-    opacity: 1;
-  }
+/* 상단 헤더 */
+.top-nav {
+  position: relative;
+  background: linear-gradient(
+    180deg,
+    #f4ead8,
+    #e4d2b5
+  );
+  border-bottom: 3px double #a88a5c;
+  box-shadow: inset 0 1px 0 #fff8e9;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  body {
-    animation: none;
-  }
+/* 타이틀 */
+.top-nav h1,
+.archive-header h1 {
+  color: #493126;
+  letter-spacing: 0.16em;
+  font-weight: 400;
+  text-shadow: 0 1px 1px #fff9eb;
+}
+
+/* 입장 페이지 복귀 버튼 */
+.back-link {
+  color: #765438;
+  padding: 7px 12px;
+  border: 1px solid #b69a71;
+  border-radius: 3px;
+  transition: background 0.25s, color 0.25s;
+}
+
+.back-link:hover {
+  background: #79583f;
+  color: #f2e8d6;
+}
+
+/* 캐릭터 수 표시 */
+.archive-label,
+.record-count {
+  color: #80603e;
+  letter-spacing: 0.15em;
 }
 </style>

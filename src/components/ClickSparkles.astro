@@ -1,0 +1,32 @@
+<script>
+  let controller: AbortController | undefined;
+  const particles = new Set<HTMLElement>();
+  function cleanup() {
+    controller?.abort();
+    particles.forEach(p => p.remove());
+    particles.clear();
+  }
+  function init() {
+    cleanup();
+    controller = new AbortController();
+    document.addEventListener('click', (event) => {
+      if (!event.isTrusted || event.detail === 0 || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      for (let i = 0; i < 9; i++) {
+        const p = document.createElement('span');
+        const angle = i * Math.PI * 2 / 9;
+        const distance = 24 + Math.random() * 44;
+        p.textContent = i % 3 === 0 ? '✦' : '✧';
+        p.style.cssText = `position:fixed;left:${event.clientX}px;top:${event.clientY}px;z-index:2147483647;pointer-events:none;line-height:1;color:${i%2 ? '#ffe3a1' : '#fff9e8'};font-size:${9+Math.random()*12}px;text-shadow:0 0 5px #e6a74e;`;
+        document.body.append(p);
+        particles.add(p);
+        const animation = p.animate([
+          {transform:'translate(-50%,-50%) scale(.4)',opacity:1},
+          {transform:`translate(calc(-50% + ${Math.cos(angle)*distance}px),calc(-50% + ${Math.sin(angle)*distance}px)) rotate(55deg) scale(.15)`,opacity:0}
+        ],{duration:600,easing:'ease-out'});
+        animation.onfinish = () => {p.remove();particles.delete(p);};
+      }
+    }, {capture:true,signal:controller.signal});
+  }
+  document.addEventListener('astro:page-load',init);
+  document.addEventListener('astro:before-swap',cleanup);
+</script>

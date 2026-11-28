@@ -1,0 +1,59 @@
+---
+import type { characters as CharacterData } from '../data/characters';
+interface Props { characters: typeof CharacterData }
+const { characters } = Astro.props;
+---
+<div class="character-index">
+  <button class="index-open" type="button" aria-haspopup="dialog">⌃ &nbsp; CHARACTER INDEX &nbsp; · &nbsp; {characters.length}</button>
+  <dialog class="index-dialog" aria-labelledby="index-title">
+    <div class="index-panel">
+      <header><h2 id="index-title">CHARACTER INDEX</h2><button class="index-close" type="button" aria-label="Close">×</button></header>
+      <input class="index-search" type="search" placeholder="Search characters…" aria-label="Search characters" />
+      <div class="index-grid">
+        {characters.map((c,i)=>(<a class="index-card" href={`/characters/${c.id}/`} data-search={`${c.name} ${c.furigana ?? ''} ${c.category ?? ''}`}>
+          <img src={c.image} alt={c.name} loading="lazy" decoding="async" draggable="false" />
+          <small>NO. {String(i+1).padStart(3,'0')}</small><h3>{c.name}</h3>{c.category && <p>{c.category}</p>}
+        </a>))}
+      </div>
+      <p class="index-empty" hidden>No characters found.</p>
+    </div>
+  </dialog>
+</div>
+<script>
+let cleanup: (()=>void)|undefined;
+function initIndex(){
+  cleanup?.();
+  const root=document.querySelector<HTMLElement>('.character-index');
+  if(!root)return;
+  const dialog=root.querySelector<HTMLDialogElement>('dialog')!;
+  const open=root.querySelector<HTMLButtonElement>('.index-open')!;
+  const search=root.querySelector<HTMLInputElement>('.index-search')!;
+  const cards=Array.from(root.querySelectorAll<HTMLElement>('.index-card'));
+  const empty=root.querySelector<HTMLElement>('.index-empty')!;
+  const controller=new AbortController();const signal=controller.signal;
+  let previousOverflow='';
+  function filter(){const q=search.value.trim().toLocaleLowerCase();let n=0;cards.forEach(c=>{c.hidden=!(c.dataset.search??'').toLocaleLowerCase().includes(q);if(!c.hidden)n++;});empty.hidden=n!==0;}
+  function close(){if(dialog.open)dialog.close();document.body.style.overflow=previousOverflow;}
+  open.addEventListener('click',()=>{if(dialog.open)return;previousOverflow=document.body.style.overflow;search.value='';filter();dialog.showModal();document.body.style.overflow='hidden';},{signal});
+  root.querySelector('.index-close')?.addEventListener('click',close,{signal});
+  dialog.addEventListener('click',e=>{if(e.target===dialog)close();},{signal});
+  dialog.addEventListener('cancel',e=>{e.preventDefault();close();},{signal});
+  search.addEventListener('input',filter,{signal});
+  cleanup=()=>{if(dialog.open)close();controller.abort();};
+}
+document.addEventListener('astro:page-load',initIndex);
+document.addEventListener('astro:before-swap',()=>cleanup?.());
+</script>
+<style>
+.character-index{text-align:center;padding:0 0 8px;color:#392c20;}.index-open{border:1px solid #ad926c;background:#e9dfcd;color:#765b40;padding:9px 24px;border-radius:8px 8px 0 0;letter-spacing:.15em;font:inherit;font-size:11px;cursor:pointer;}.index-open:hover{background:#d8c5a6;}
+.index-dialog{position:fixed;inset:auto 0 0;margin:0 auto;width:min(100%,1100px);max-width:100%;max-height:85svh;padding:0;order:1px solid #ad926c;border-radius:14px 14px 0 0;background:#e9dfcd;color:#392c20;overflow:hidden;text-align:left;}.index-dialog[open]{animation:rise .35s cubic-bezier(.2,.8,.2,1) both;}.index-dialog::backdrop{background:#21170fb0;}.index-panel{max-height:84svh;display:flex;flex-direction:column;padding:20px;gap:14px;}.index-panel header{display:flex;align-items:center;justify-content:space-between;}.index-panel h2{margin:0;font-size:19px;letter-spacing:.15em;font-weight:400;}.index-close{background:none;border:0;color:#765b40;font-size:30px;cursor:pointer;}.index-search{padding:10px 12px;border:1px solid #bca789;background:#f5eddf;color:#392c20;font:inherit;}.index-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;overflow:auto;min-height:0;overscroll-behavior:contain;padding:2px 6px 12px 2px;}.index-card{display:block;padding:8px;background:#f1e7d6;border:1px solid #bca789;text-decoration:none;color:#392c20;text-align:center;}.index-card:hover{border-color:#765b40;background:#dfcfb4;}.index-card img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;}.index-card small{display:block;margin-top:8px;color:#94734e;font-size:10px;}.index-card h3{font-size:16px;font-weight:400;margin:6px 0;overflow-wrap:anywhere;}.index-card p{font-size:11px;margin:0;color:#94734e;}[hidden]{display:none!important;}@keyframes rise{from{transform:translateY(100%)}to{transform:translateY(0)}}@media(max-width:600px){.index-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;}.index-panel{padding:12px;}}@media(prefers-reduced-motion:reduce){.index-dialog[open]{animation:none;}}
+button {
+  font-family: Georgia, serif;
+}
+
+button:has(> span) {
+  transition:
+    background-color 0.25s,
+    box-shadow 0.25s;
+}
+</style>
