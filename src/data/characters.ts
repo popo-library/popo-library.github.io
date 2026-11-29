@@ -2,16 +2,17 @@
 export const characters = [
   {
     id: "popo-female",
-    name: "ポポ(女)",
+    name: "ユズ(女)",
     image: "/images/characters/hana.webp",
     category: "代理",
-    description: "ポポの代理",
+    description: `1人目の代理
+ライブラリーの管理人`,
 
     profile: [
-      { label: "NAME", value: "ポポ(女)" },
+      { label: "NAME", value: "ユズ(女)" },
     ],
 
-    prompt: `girl, cute catlike face, round soft facial features, softly rounded cheeks, small delicate nose, close mouth, small mouth, ^-shaped mouth, slightly pointed canine teeth,
+    prompt: `cute catlike face, round soft facial features, softly rounded cheeks, small delicate nose, close mouth, small mouth, ㅅ-shaped mouth, slightly pointed canine teeth, 
 
 large tea-green eyes, deep muted green irises, round-shaped eyes, soft drooping outer eye corners, gentle eye shape, delicate light brown eyebrows, fine light brown eyelashes, soft eyelashes,
 
@@ -19,27 +20,30 @@ long pastel yellow hair with pastel pink gradient, soft pale butter yellow hair,
 
 sparse layered bangs, wispy side-swept bangs, asymmetrical fringe, forehead partially exposed, no center part, a few delicate loose strands framing the face,
 
-feline ears, cute cat ears, soft fluffy cat ears,
+1.5::feline ears, cute cat ears, soft fluffy cat ears, soft cat tail::, 
 
-delicate masculine appearance, soft androgynous beauty, relaxed casual styling, natural fabric folds, refined character design`,
-    outfitPrompt: `light cream oversized sweatshirt dress, knee-length, relaxed straight fit, wide white shirt collar, dropped shoulders, voluminous sleeves, thin black leather belt with silver buckle, silver bracelets, white ankle socks with lace cuffs, black Mary Jane shoes with rounded toes and low block heels`,
+tiny scattered small sparkles floating beside the face,
+
+delicate masculine appearance, soft androgynous beauty, relaxed casual styling, natural fabric folds, refined character design,`,
+    outfitPrompt: `casual dark academia fashion, vintage casual clothing, relaxed fit, loose layered clothing, soft knitwear, textured fabrics, subtle plaid patterns, classic leather shoes, understated vintage accessories, 1.3::muted warm earthy colors::, -1::school uniform, formal suit, tight-fitting clothing::`,
     negativePrompt: ``,
   },
 
   {
     id: "popo-male",
-    name: "ポポ(男)",
+    name: "ユズ(男)",
     image: "/images/characters/dul.webp",
     category: "代理",
-    description: "ポポの代理",
+    description: `2人目の代理
+ライブラリーの修理屋`,
 
     profile: [
-      { label: "NAME", value: "ポポ(男)" },
+      { label: "NAME", value: "ユズ(男)" },
     ],
 
     prompt: `young adult male, slender masculine figure, delicate masculine anatomy, graceful masculine body proportions, slender limbs, subtle masculine physique,
 
-cute catlike face, softly rounded facial features, softly rounded cheeks, small delicate nose, small mouth, ^-shaped mouth, slightly pointed canine teeth,
+cute catlike face, softly rounded facial features, softly rounded cheeks, small delicate nose, small mouth, ㅅ-shaped mouth, slightly pointed canine teeth,
 
 tea-green eyes, deep muted green irises, round-shaped eyes, soft drooping outer eye corners, gentle eye shape, delicate light brown eyebrows, fine light brown eyelashes, soft eyelashes,
 
@@ -47,10 +51,12 @@ long pastel yellow hair with pastel pink gradient, soft pale butter yellow hair,
 
 sparse layered bangs, wispy side-swept bangs, asymmetrical fringe, forehead partially exposed, no center part, a few delicate loose strands framing the face,
 
-feline ears, cute cat ears, soft fluffy cat ears,
+1.5::feline ears, cute cat ears, soft fluffy cat ears, soft cat tail::, 
 
-delicate masculine appearance, soft androgynous beauty, relaxed casual styling, natural fabric folds, refined character design`,
-    outfitPrompt: `light cream oversized sweatshirt, wide white shirt collar, dropped shoulders, voluminous sleeves, high-waisted ivory beige straight-leg trousers, dark brown leather belt with silver buckle, silver bracelets, delicate wristwatch, white low-top sneakers with thick rubber soles`,
+tiny scattered small sparkles floating beside the face,
+
+delicate masculine appearance, soft androgynous beauty, relaxed casual styling, natural fabric folds, refined character design,`,
+    outfitPrompt: `casual dark academia fashion, vintage casual clothing, relaxed fit, loose layered clothing, soft knitwear, textured fabrics, subtle plaid patterns, classic leather shoes, understated vintage accessories, 1.3::muted warm earthy colors::, -1::school uniform, formal suit, tight-fitting clothing::`,
     negativePrompt: ``,
   },
 
@@ -59,7 +65,8 @@ delicate masculine appearance, soft androgynous beauty, relaxed casual styling, 
     name: "トミ(男)",
     image: "/images/characters/tomi_m.webp",
     category: "代理",
-    description: "ポポの2人目の代理",
+    description: `2人目の代理
+ライブラリーの修理屋`,
 
     profile: [
       { label: "NAME", value: "トミ(男)" },
@@ -87,7 +94,8 @@ thick cross-shaped scar on under cheek, thin eyebrows, fine upper eyelashes, no 
     name: "トミ(女)",
     image: "/images/characters/tomi_w.webp",
     category: "代理",
-    description: "ポポの2人目の代理",
+    description: `2人目の代理
+ライブラリーの修理屋`,
 
     profile: [
       { label: "NAME", value: "トミ(女)" },
