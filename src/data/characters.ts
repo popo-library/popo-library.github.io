@@ -489,40 +489,6 @@ pair of small black bat wings attached to both sides of the waist, symmetrical m
     negativePrompt: `2::straight blunt bangs, evenly cut straight-across fringe, neat horizontal fringe line, uniform bang length, straight blunt bangs, short bangs, micro bangs, split bangs, parted bangs, center-parted hair::, middle part, curtain bangs, swept-back bangs, slicked-back hair, curly hair, wavy hair, permed hair, frizzy hair, tangled hair, spiky hair, bowl cut, bob cut, undercut, shaved sides, buzz cut, long hair, waist-length hair, ponytail, twin tails, braids, dreadlocks, hair bun, bald`,
 },
 {
-    id: "rak",
-    name: "ラク",
-    image: "/images/characters/rak.webp",
-    category: "",
-    description: `身長：189cm`,
-
-    profile: [
-      { label: "NAME", value: "ラク" },
-      { label: "AGE", value: "21" },
-      { label: "GENDER", value: "男" },
-      { label: "SPECIES", value: "ユキヒョウ" },
-    ],
-
-    prompt: `anthropomorphic snow leopard, male, snow leopard ears, long thick snow leopard tail, white and black spotted fur pattern,
-
-1.5::very pale cool-toned skin, subtle bluish undertones, pale cool pink undertones::,
-
-very tall, massive imposing physique, exceptionally large muscular build, extremely broad shoulders, massive wide back, thick muscular neck, huge trapezius muscles, massive muscular arms, thick forearms, enormous broad chest, large full pectoral muscles, thick muscular torso, massive muscular thighs, thick powerful legs, bulky dense muscles, heavy muscular frame,
-
-long nape-length hair, back hair fully covering the nape, layered tousled hair at the back, slightly spiky layered ends, long heavy bangs covering the eyes, bangs falling down to eye level, almost completely obscured eyes, pale white hair,
-
-narrow slit-like eyes, half-lidded eyes, sharp narrow eye shape, vivid icy blue eyes, horizontal snow leopard markings beneath the eyes, faintly defined cupid's bow, expressionless,
-
-black snow leopard spots on forearms, scattered black snow leopard markings along the arms, black paw pads on palms, sharp claws, clawed fingers,
-
-((black snow leopard spots on calves, scattered black snow leopard markings along the legs, black paw pads on soles, sharp claws, clawed toes,))
-
-scattered scars across the body, multiple thin healed scratches, visible scratch marks on skin,
-
-thick black leather dog collar, metallic buckle, heavy metal chain attached to the collar, dangling iron chain,`,
-    outfitPrompt: `loosely worn white dress shirt, heavily unbuttoned shirt, shirt hanging loosely off the shoulders, disheveled open collar, exposed chest, black tailored slacks, black leather belt, bare feet,`,
-    negativePrompt: `5::Furry::, straight long hair, long hair, straight very long hair, straight hair, sleek hair, blunt hair ends, straight locks`,
-},
-{
     id: "runa",
     name: "ルナ",
     image: "/images/characters/runa.webp",
@@ -911,6 +877,40 @@ ribbon tied at the back of the neck, turquoise fabric accents,
 
 elegant pointed high heels, dark muted plum shoes, jade-green ankle straps, small jade-green ankle bows,`,
     negativePrompt: `dark skin, tanned skin, short hair, medium hair, short bangs, blunt bangs, straight bangs, center-parted bangs, split bangs, symmetrical bangs, slicked-back hair, straight flat hair, thin hair, flat crown, short sidelocks, short back hair, bob cut, ponytail, high ponytail, twin tails, pigtails, braided hair, multiple buns, double bun, messy tangled hair, hair covering entire face, missing hair ornaments, missing headband, missing ribbon, extra hair accessories`,
+},
+{
+    id: "rak",
+    name: "ラク",
+    image: "/images/characters/rak.webp",
+    category: "【ペアあり】",
+    description: `身長：189cm`,
+
+    profile: [
+      { label: "NAME", value: "ラク" },
+      { label: "AGE", value: "21" },
+      { label: "GENDER", value: "男" },
+      { label: "SPECIES", value: "ユキヒョウ" },
+    ],
+
+    prompt: `anthropomorphic snow leopard, male, snow leopard ears, long thick snow leopard tail, white and black spotted fur pattern,
+
+1.5::very pale cool-toned skin, subtle bluish undertones, pale cool pink undertones::,
+
+very tall, massive imposing physique, exceptionally large muscular build, extremely broad shoulders, massive wide back, thick muscular neck, huge trapezius muscles, massive muscular arms, thick forearms, enormous broad chest, large full pectoral muscles, thick muscular torso, massive muscular thighs, thick powerful legs, bulky dense muscles, heavy muscular frame,
+
+long nape-length hair, back hair fully covering the nape, layered tousled hair at the back, slightly spiky layered ends, long heavy bangs covering the eyes, bangs falling down to eye level, almost completely obscured eyes, pale white hair,
+
+narrow slit-like eyes, half-lidded eyes, sharp narrow eye shape, vivid icy blue eyes, horizontal snow leopard markings beneath the eyes, faintly defined cupid's bow, expressionless,
+
+black snow leopard spots on forearms, scattered black snow leopard markings along the arms, black paw pads on palms, sharp claws, clawed fingers,
+
+((black snow leopard spots on calves, scattered black snow leopard markings along the legs, black paw pads on soles, sharp claws, clawed toes,))
+
+scattered scars across the body, multiple thin healed scratches, visible scratch marks on skin,
+
+thick black leather dog collar, metallic buckle, heavy metal chain attached to the collar, dangling iron chain,`,
+    outfitPrompt: `loosely worn white dress shirt, heavily unbuttoned shirt, shirt hanging loosely off the shoulders, disheveled open collar, exposed chest, black tailored slacks, black leather belt, bare feet,`,
+    negativePrompt: `5::Furry::, straight long hair, long hair, straight very long hair, straight hair, sleek hair, blunt hair ends, straight locks`,
 },
 {
     id: "kb",
