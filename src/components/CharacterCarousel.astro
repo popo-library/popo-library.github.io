@@ -7,7 +7,7 @@ const { characters } = Astro.props;
   <div class="shelf-stage">
     <div class="shelf-line"></div>
     {characters.map((c,i) => (
-      <div class="volume" data-name={c.name} data-index={i} style={`--hue:${[24,18,32,12,28,38][i%6]}`}>
+      <div class="volume" data-name={c.name} data-character-id={c.id} data-index={i} style={`--hue:${[24,18,32,12,28,38][i%6]}`}>
         <a class="front" href={`/characters/${c.id}/`} draggable="false">
           <div class="cover-heading"><span>POPO'S CHARACTER</span><span>NO. {String(i+1).padStart(3,'0')}</span></div>
           <img src={c.image} alt={c.name} draggable="false" decoding="async" />
@@ -37,7 +37,11 @@ function init(){
   const name=root.querySelector<HTMLElement>('.current-name')!;
   const counter=root.querySelector<HTMLElement>('.counter')!;
   const controller=new AbortController(); const signal=controller.signal;
-  let pos=0,target=0,frame=0,last=0,width=stage.clientWidth,height=stage.clientHeight;
+  const storageKey='popo:archive:last-character';
+  let savedId:string|null=null;
+  try { savedId=sessionStorage.getItem(storageKey); } catch {}
+  const initial=Math.max(0,books.findIndex(book=>book.dataset.characterId===savedId));
+  let pos=initial,target=initial,frame=0,last=0,width=stage.clientWidth,height=stage.clientHeight;
   let pointer:number|null=null,startX=0,startPos=0,moved=false,suppressUntil=0,wheelAt=0,shown=-1;
   let opening=false; let openTimer=0;
   const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -90,6 +94,7 @@ function init(){
     const i=Number(b.dataset.index);
     if(i!==Math.round(target)||Math.abs(pos-i)>.08){go(i);return;}
     const link=b.querySelector<HTMLAnchorElement>('a.front');if(!link)return;
+    try { sessionStorage.setItem(storageKey,b.dataset.characterId??''); } catch {}
     opening=true;cancelAnimationFrame(frame);frame=0;
     if(reduced){window.location.assign(link.href);return;}
     b.classList.add('is-opening');root.classList.add('is-opening');
