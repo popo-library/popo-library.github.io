@@ -117,6 +117,35 @@ thick cross-shaped scar on under cheek, thin eyebrows, fine upper eyelashes, no 
     outfitPrompt: `industrial work jumpsuit, jumpsuit worn halfway down, upper half of jumpsuit tied around waist, fitted sleeveless tank top, military combat boots`,
     negativePrompt: ``,
   },
+  {
+    id: "starppi",
+    name: "スターピー",
+    image: "/images/characters/starppi.webp",
+    description: `身長：163cm`,
+
+    profile: [
+      { label: "NAME", value: "スターピー" },
+      { label: "AGE", value: "??" },
+      { label: "GENDER", value: "女" },
+      { label: "SPECIES", value: "空妖精" },
+    ],
+
+    prompt: `girl, adult female, petite stature, youthful round face, fair porcelain skin, 1.4::huge breasts, voluptuous figure, narrow waist, wide hips, thick thighs::,
+
+1.5::pointed double hair buns, cone-shaped hair buns on top of head::,
+
+1.3::heart-shaped braided hair loops on both sides of the head::, 2::thin waist-length twintails::, 
+
+straight blunt bangs, separated wispy bangs, single thin chin-length sidelock on each side, extending from the outer edges of the bangs,
+
+1.5::light pastel rainbow hair, pastel multicolored hair, soft iridescent hair gradients::,
+
+large round eyes, 1.5::opalescent eyes, pastel cyan outer iris, lavender inner iris, pink star-shaped pupils::, white eyelashes, glossy lips,
+
+ translucent heart-shaped earrings,`,
+    outfitPrompt: `white futuristic cropped jacket, oversized translucent puff sleeves, pastel holographic corset top, high-waisted layered pleated skirt, iridescent fabric, translucent PVC ribbons, star-shaped buckles, mismatched pastel thighhighs, chunky platform boots,`,
+    negativePrompt: ``,
+},
 {
     id: "paul",
     name: "パウル・フォン・ラーベン",
