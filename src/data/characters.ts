@@ -751,16 +751,22 @@ laurel wreath adorning both sides of the head, delicate golden laurel leaves,`,
       { label: "SPECIES", value: "人間" },
     ],
 
-    prompt: `adult female, delicate and beautiful feminine face, pale ivory skin, soft facial features, slender oval face, small delicate nose, soft natural lips, elegant and ethereal beauty, 1.4::glossy highlight::,
+    prompt: `adult female, eastern dragon girl, humanoid oriental dragon, delicate feminine face, pale ivory skin, slender oval face, small delicate nose, soft natural lips, ethereal beauty, 1.4::glossy highlight::,
 
-light sage blonde hair, muted grayish blonde hair, pale ash blonde hair with a subtle green undertone, desaturated pastel colors, medium layered hair, short fluffy hairstyle, soft wavy locks, single hair intake, wolf cut, asymmetrical bangs, ahoge, loose strands falling over the forehead, light volume at the crown, visible ears,
+light sage ash blonde hair, dusty lavender underlights, iridescent mint hair highlights, medium-length wolf cut, soft wavy layers, single hair intake, asymmetrical bangs, ahoge, wispy strands,
 
-muted violet eyes, dusty purple eyes, reddish violet undertones, purple irises with subtle pink highlights, delicate eyelashes, half-lidded eyes, languid gaze, sleepy gentle eyes,
+1.5::muted violet eyes, round pupils, white eyelashes::, half-lidded eyes, languid gaze,
 
-moderately full breasts, medium-sized breasts,
+1.3::branching ivory dragon antlers, elongated pointed ears::,
 
-soft skin shading, refined anime lineart, soft cel shading, delicate highlights, detailed individual hair strands,`,
-    outfitPrompt: `fitted light sage gray-green cropped cardigan, button-up cardigan, black lace-trim camisole, exposed midriff, high-waisted charcoal gray wide-leg trousers, loose straight-leg fit, gray and white sneakers`,
+1.5::iridescent jade green dragon scales along temples, sides of neck and outer forearms::, delicate pearlescent scales,
+
+1.5::long serpentine eastern dragon tail, jade green scales, ivory underside, fluffy pale sage fur along the tail ridge, flowing fur tuft at tail tip::, wingless dragon,
+
+moderately full breasts,
+
+soft skin shading, refined anime lineart, soft cel shading, pearlescent highlights, detailed hair strands,`,
+    outfitPrompt: `modern oriental fantasy outfit, asymmetrical silk robe, crossed collar, flowing wide sleeves, delicate golden cloud embroidery, fitted inner top, high-waisted wide-leg trousers, jade waist ornament, long decorative tassels, open-toe heeled sandals, delicate gold accessories,`,
     negativePrompt: ``,
 },
 {
