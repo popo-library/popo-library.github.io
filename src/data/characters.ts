@@ -117,6 +117,37 @@ thick cross-shaped scar on under cheek, thin eyebrows, fine upper eyelashes, no 
     outfitPrompt: `industrial work jumpsuit, jumpsuit worn halfway down, upper half of jumpsuit tied around waist, fitted sleeveless tank top, military combat boots`,
     negativePrompt: ``,
   },
+    {
+    id: "rubel",
+    name: "ルベル",
+    image: "/images/characters/rbuel.webp",
+    description: `身長：197cm`,
+
+    profile: [
+      { label: "NAME", value: "ルベル" },
+      { label: "AGE", value: "29" },
+      { label: "GENDER", value: "男" },
+      { label: "SPECIES", value: "毒サソリ" },
+    ],
+
+    prompt: `adult male, handsome celestial scorpion deity, humanoid scorpion spirit, very tall, broad shoulders, lean muscular physique, elegant elongated proportions, pale porcelain skin, refined masculine face, sharp jawline,
+
+1.5::extremely long flowing black hair, dark crimson gradient hair tips, silky layered hair::, high half-up ponytail, long asymmetrical bangs, loose face-framing strands,
+
+1.5::luminous crimson eyes, narrow eyes, black sclera, delicate golden iris rings::, long black eyelashes, half-lidded eyes,
+
+1.5::delicate crimson constellation markings across temples and collarbone, scorpio constellation markings, tiny luminous red dots beneath eyes::,
+
+glossy obsidian chitin plates along shoulders and forearms, fine golden engravings on exoskeleton,
+
+2::single enormous segmented scorpion tail, glossy obsidian exoskeleton, glowing crimson joints, large venom gland, sharp curved stinger, elegant upward-curving tail::,
+
+ornate celestial silver hair ornaments, suspended ruby gemstones, delicate star-shaped earrings,
+
+refined anime lineart, soft skin shading, glossy obsidian texture, subtle crimson highlights, detailed hair strands,`,
+    outfitPrompt: `1.5::celestial gothic ceremonial attire, fitted black sleeveless high-neck top, asymmetrical flowing black mantle, crimson constellation embroidery::, exposed muscular arms, layered waist drapes, high-waisted black trousers, ornate silver chains, ruby waist ornaments, black armored boots,`,
+    negativePrompt: ``,
+},
   {
     id: "starppi",
     name: "スターピー",
