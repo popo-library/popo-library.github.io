@@ -120,7 +120,7 @@ thick cross-shaped scar on under cheek, thin eyebrows, fine upper eyelashes, no 
     {
     id: "rubel",
     name: "ルベル",
-    image: "/images/characters/rbuel.webp",
+    image: "/images/characters/rubel.webp",
     description: `身長：197cm`,
 
     profile: [
