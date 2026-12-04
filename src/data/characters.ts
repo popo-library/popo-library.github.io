@@ -724,9 +724,9 @@ warm milky pink palette, low saturation, simplified cel shading, clean bold line
       { label: "SPECIES", value: "人間" },
     ],
 
-    prompt: `young cute girl,
+    prompt: `young cute girl,  
 
-Hair: waist-length straight hair, kotori beige roots, warm beige midtones, 2::smooth gradient fading to pure white tips::, 2.5::short hime cut, blunt side locks, straight cheek-length sidelocks::, 1.5::short choppy bangs, uneven jagged fringe, short blunt bangs above eyebrows::,
+Hair: 2::short hime cut, straight cheek-length sidelocks::, waist-length straight back hair, kotori beige roots, warm beige midtones, 1.5::smooth gradient fading to pure white tips::, 1.3::short choppy bangs, uneven jagged fringe, short blunt bangs above eyebrows::,
 
 Face: 1.3::large round puppy eyes, strongly downturned outer eye corners::, rounded lower eyelids, white irises, pink limbal rings, star-shaped highlights, thick warm beige eyelashes, beauty marks under both eyes, soft natural complexion, 1.2::full plump lips::, subtle natural lip color, short thick straight white eyebrows, short inu eyebrows, soft rounded facial features, small nose, rosy cheeks,`,
     outfitPrompt: `off-shoulder white knit sweater, exposed shoulders, soft ribbed knit texture, loose fit, beige pleated tennis skirt, high-waisted skirt, white knee-high socks, ivory leg warmers, slouchy leg warmers, black Mary Jane shoes, rounded toes, strap across the instep, delicate silver chain necklace, small butterfly-shaped pendant worn around the neck,`,
