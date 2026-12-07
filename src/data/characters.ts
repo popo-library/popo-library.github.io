@@ -257,8 +257,7 @@ antique handmade toy aesthetic, muted earthy colors, detailed textile texture,`,
     id: "raven",
     name: "レイヴン",
     image: "/images/characters/raven.webp",
-    description: `身長：193cm`
-傭兵,
+    description: "身長：193cm\n傭兵",
 
     profile: [
       { label: "NAME", value: "レイヴン" },
