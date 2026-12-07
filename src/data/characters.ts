@@ -117,6 +117,208 @@ thick cross-shaped scar on under cheek, thin eyebrows, fine upper eyelashes, no 
     outfitPrompt: `industrial work jumpsuit, jumpsuit worn halfway down, upper half of jumpsuit tied around waist, fitted sleeveless tank top, military combat boots`,
     negativePrompt: ``,
   },
+      {
+    id: "vincent",
+    name: "ヴィンセント",
+    image: "/images/characters/vincent.webp",
+    description: `身長：189cm`,
+
+    profile: [
+      { label: "NAME", value: "ヴィンセント" },
+      { label: "AGE", value: "27" },
+      { label: "GENDER", value: "男" },
+      { label: "SPECIES", value: "人間" },
+    ],
+
+    prompt: `adult male, mature masculine face, handsome man, towering stature, dark tan skin,
+
+1.4::massive muscular build, broad shoulders, thick neck, enormous pectorals, thick muscular arms, narrow waist::,
+
+angular jawline, thick eyebrows, narrow eyes, pale amber eyes, clean-shaven,
+
+1.3::ash gray hair, shoulder-length straight hair, middle part, long face-framing strands::,
+
+1.5::solid matte black skin pigmentation covering entire neck, throat, chin, jawline and lower face up to cheekbones, seamless black coloration, plain unpatterned black neck, softly faded gradient edges, pigmentation ending above collarbones::,
+
+1.4::ivory white anatomical skull jawbone tattoo over blackened lower face, symmetrical skeletal teeth across mouth and cheeks, white mandible design following natural jawline::,
+
+1.4::jet black skin pigmentation starting from fingertips, completely black fingers and fingernails, black palms, continuous black coloration covering both hands, wrists, forearms and upper arms, gradually fading into natural skin tone across shoulders, smooth gradient transition::,
+
+untattooed upper face,
+
+1.3::charcoal gray sleeveless compression shirt, round neckline, clearly defined neckline seam, visible fabric texture, distinct separation between skin and clothing::,`,
+    outfitPrompt: `dark olive tactical harness, utility belt, black cargo pants, fingerless gloves, combat boots, dog tags, battle scars`,
+    negativePrompt: ``,
+},
+      {
+    id: "fizz",
+    name: "フィズ",
+    image: "/images/characters/fizz.webp",
+    description: `身長：173cm`,
+
+    profile: [
+      { label: "NAME", value: "フィズ" },
+      { label: "AGE", value: "22" },
+      { label: "GENDER", value: "男" },
+      { label: "SPECIES", value: "フクロモモンガ" },
+    ],
+
+    prompt: `boy, teenage boy, sugar glider kemonomimi, bishounen, pretty boy, youthful appearance,
+
+slender athletic build, lean muscular physique, moderately broad shoulders, toned arms, narrow waist, long legs, youthful body proportions,
+
+pale cool beige skin, youthful face, delicate facial features, soft jawline, slightly rounded cheeks, small nose, delicate lips,
+
+1.4::silver white hair, black inner hair, two-tone hair, medium-length hair, layered hair, fluffy hair, messy hair, side-swept bangs, feathered hair::, hair between eyes, soft face-framing strands, naturally tousled hair,
+
+1.3::golden amber eyes, almond-shaped eyes, slightly droopy eyes, half-lidded eyes, long eyelashes::, subtle dark markings beneath outer eye corners, gentle expression,
+
+large rounded sugar glider ears, gray ear fur, black ear rims, dusty pink inner ears, fluffy white ear fluff, no human ears,
+
+single long tail, thick fluffy tail, silver gray tail, broad charcoal black tail stripes,
+
+subtle steampunk aesthetic, vintage aviator fashion, antique brass goggles on head, small hoop earrings, single gear earring, black leather choker,`,
+    outfitPrompt: `1.4::sleek mechanical arm exoskeleton on both arms, slim articulated brass framework fitted along outer arms from shoulders to backs of hands, compact shoulder joints, small elbow hinges, fitted mechanical wrist guards::,
+
+lightweight mechanical equipment, minimal mechanical details,
+
+retractable wingsuit apparatus, cream ivory gliding fabric stretched between arm frames and waist, smooth triangular fabric panels, thin tan leather edging, reinforced fabric seams,
+
+sleeveless dark brown leather aviator jacket, high collar, ivory fitted undershirt, diagonal leather chest strap,
+
+charcoal baggy pants, leather waist belt, muted burgundy waist sash, antique pocket watch, fingerless gloves,
+
+knee-high dark brown leather boots, lace-up boots, brass buckles,`,
+    negativePrompt: ``,
+},
+      {
+    id: "chiffon",
+    name: "シフォン",
+    image: "/images/characters/chiffon.webp",
+    description: `身長：148cm`,
+
+    profile: [
+      { label: "NAME", value: "シフォン" },
+      { label: "AGE", value: "??" },
+      { label: "GENDER", value: "女" },
+      { label: "SPECIES", value: "ぬいぐるみ" },
+    ],
+
+    prompt: `girl, adult female, living plush doll, humanoid rag doll, petite stature, soft curvy figure, round face, soft doll-like facial features,
+
+1.5::patchwork fabric skin, pale ivory cloth skin, visible sewn seams across cheeks, neck, shoulders and limbs, colorful cross stitches, loose embroidery threads, sewing needles threaded through fabric skin::,
+
+1.5::dusty pink and cream colored yarn hair, thick wool yarn strands, knitted hair texture, fluffy short bob, uneven yarn bangs::,
+
+1.5::large metal zipper pull attached to the crown of head, visible zipper track along scalp::,
+
+mismatched eyes, mint green left eye, lavender right eye, button-like irises, short eyelashes,
+
+safety pin earrings, colorful button hair accessories, sewing needle hairpins, safety pin choker, dangling spools of thread,`,
+    outfitPrompt: `1.5::oversized patchwork dress, mismatched fabric scraps, gingham fabric, floral patterned cloth, corduroy patches, lace scraps, exposed stitching, asymmetrical ruffled hem::,
+
+mismatched striped stockings, oversized rounded patchwork boots, decorative buttons, dangling loose threads,
+
+whimsical vintage toy aesthetic, pastel colors, handmade textile texture,`,
+    negativePrompt: ``,
+},
+      {
+    id: "patch",
+    name: "パッチ",
+    image: "/images/characters/patch.webp",
+    description: `身長：181cm`,
+
+    profile: [
+      { label: "NAME", value: "パッチ" },
+      { label: "AGE", value: "??" },
+      { label: "GENDER", value: "男" },
+      { label: "SPECIES", value: "ぬいぐるみ" },
+    ],
+
+    prompt: `boy, adult male, living plush doll, humanoid rag doll, tall stature, lean muscular physique, broad shoulders, narrow waist, mature handsome face,
+
+1.5::patchwork fabric skin, muted beige and charcoal cloth skin, asymmetrical fabric panels across body, thick black stitching along jawline, neck and arms, exposed cross stitches, loose red threads, threaded sewing needles embedded in fabric skin::,
+
+1.5::dark charcoal and muted burgundy yarn hair, thick twisted wool strands, coarse knitted hair texture, messy medium-length hair, asymmetrical bangs::,
+
+1.5::oversized antique brass zipper pull attached to the crown of head, visible metal zipper track along scalp::,
+
+mismatched eyes, amber left eye, muted teal right eye, button-like irises, narrow eyes,
+
+multiple safety pin piercings, antique brass safety pin earrings, black thread necklace with hanging safety pins, thimble pendant,`,
+    outfitPrompt: `1.5::oversized asymmetrical patchwork jacket, mismatched fabric scraps, tartan cloth, worn denim, dark velvet, rough burlap, exposed seams, irregular fabric patches::,
+
+loose patchwork trousers, mismatched pockets, hanging fabric strips, heavy stitched boots, oversized buttons, dangling red threads,
+
+antique handmade toy aesthetic, muted earthy colors, detailed textile texture,`,
+    negativePrompt: ``,
+},
+      {
+    id: "raven",
+    name: "レイヴン",
+    image: "/images/characters/raven.webp",
+    description: `身長：193cm`
+傭兵,
+
+    profile: [
+      { label: "NAME", value: "レイヴン" },
+      { label: "AGE", value: "33" },
+      { label: "GENDER", value: "男" },
+      { label: "SPECIES", value: "人間" },
+    ],
+
+    prompt: `adult male, mature masculine face, handsome man, towering stature, dark tan skin,
+
+1.4::massive muscular build, broad shoulders, thick neck, enormous pectorals, thick muscular arms, narrow waist::,
+
+angular jawline, thick eyebrows, narrow eyes, pale amber eyes, clean-shaven,
+
+1.3::ash gray hair, shoulder-length straight hair, middle part, long face-framing strands::,
+
+1.5::solid matte black skin pigmentation covering entire neck, throat, chin, jawline and lower face up to cheekbones, seamless black coloration, plain unpatterned black neck, softly faded gradient edges, pigmentation ending above collarbones::,
+
+1.4::ivory white anatomical skull jawbone tattoo over blackened lower face, symmetrical skeletal teeth across mouth and cheeks, white mandible design following natural jawline::,
+
+1.4::jet black skin pigmentation starting from fingertips, completely black fingers and fingernails, black palms, continuous black coloration covering both hands, wrists, forearms and upper arms, gradually fading into natural skin tone across shoulders, smooth gradient transition::,
+
+untattooed upper face,
+
+1.3::charcoal gray sleeveless compression shirt, round neckline, clearly defined neckline seam, visible fabric texture, distinct separation between skin and clothing::,`,
+    outfitPrompt: `dark olive tactical harness, utility belt, black cargo pants, fingerless gloves, combat boots, dog tags, battle scars`,
+    negativePrompt: ``,
+},
+      {
+    id: "tsuyuha",
+    name: "雨森 露葉",
+    furigana: "あめもり     つゆは",
+    image: "/images/characters/tsuyuha.webp",
+    description: `身長：130cm`,
+
+    profile: [
+      { label: "NAME", value: "雨森 露葉" },
+      { label: "AGE", value: "16" },
+      { label: "GENDER", value: "女" },
+      { label: "SPECIES", value: "グラスフロッグ" },
+    ],
+
+    prompt: `high school girl, glass frog inspired humanoid, amphibian girl,
+
+1.3::short stature, petite frame::, small body frame, slender physique, narrow shoulders, delicate build, natural teenage body proportions, age-appropriate anatomy, proportionate head-to-body ratio, delicate facial features, round face,
+
+1.4::translucent pale lime green skin, semi-transparent mint green skin, translucent abdominal skin::,
+
+extremely faint vertebral column and pelvic bones visible through translucent abdomen, barely visible skeletal structure beneath skin, low-contrast pale mint skeletal details, soft diffused transparency,
+
+tiny yellowish white speckles scattered across cheeks, shoulders and arms, glossy moist skin, jelly-like skin texture,
+
+large golden green eyes, 1.3::horizontal pupils::, intricate golden iris patterns, slightly droopy eyes, short eyelashes,
+
+pale lime green hair, translucent mint green hair tips, glossy jelly-like hair, rounded short bob, 1.4::two small symmetrical looped hair buns on top of head::, scalloped bangs, rounded chunky hair locks, inward curled hair ends, delicate pearlescent hair highlights,
+
+1.5::four-fingered amphibian hands, exactly four digits on each hand, one thumb and three fingers per hand::, webbed fingers, translucent green webbing between fingers, rounded fingertips, round adhesive finger pads,`,
+    outfitPrompt: `Japanese school uniform, white sailor blouse, dark navy sailor collar, white collar stripes, light green neckerchief, navy pleated skirt, white crew socks, black loafers`,
+    negativePrompt: ``,
+},
     {
     id: "rubel",
     name: "ルベル",
