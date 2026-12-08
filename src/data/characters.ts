@@ -836,26 +836,20 @@ layered rings,`,
       { label: "SPECIES", value: "人間" },
     ],
 
-    prompt: `delicate feminine facial features, small delicate nose, soft facial contours, small delicate lips, naturally shaped lips, subtle lip definition,
+    prompt: `adult male, 1.5::fair porcelain skin, cool pale complexion::, tall stature, 1.8::8.5-head-tall proportions, elongated legs, long slender limbs, narrow waist, broad shoulders, lean muscular build, naturally defined muscles, elegant model-like physique, balanced full-body anatomy, well-proportioned figure,
 
-high twin tails, two long straight twin tails reaching down to the calves, two thin separate accent braids, one attached beside each twin tail base, twin tails with long braided strands, one long thin braid attached at the base of each twin tail, two separate braids, braids extending from twin tail roots, long braids following the length of each twin tail, braids hanging alongside twin tails, integrated braided hair sections, symmetrical braided twin tails,
+platinum silver-white hair, medium-length tousled layered hair, voluminous messy crown, low thin long ponytail tied at the nape, sparse long trailing ponytail strands, narrow crimson braided hair tie, loosely braided ponytail base, asymmetrical swept-back bangs, irregular outward-flipped hair ends, wispy flyaway strands,
 
-1.6::misty blue::, 1.3::very light pastel red::, 1.3::very light pastel pink::, 1.3::very light pastel lavender::, four-color hair gradient, equal distribution of four colors, each color covering exactly 25% of the hair, evenly balanced color proportions, four distinct equal-sized color sections, smooth seamless gradient transitions, consistent color saturation, soft pale pastel tones, low saturation, high brightness,
+handsome mature masculine face, refined symmetrical facial features, prominent cheekbones, sharp elegant jawline,
 
-narrow almond-shaped eyes, cat round eyes, elongated eyes,  slightly drooping outer eye corners, long delicate eyelashes, subtle lower eyelashes,
+1.5::narrow upturned eyes, sharp almond-shaped eyes, vivid amber golden irises, intense gaze, distinct double eyelids::,
 
-pale pastel pink irises, muted rose pink eyes, soft pink pupils, subtle pink eye highlights,
+thick naturally arched eyebrows, defined straight nose, elegant lips, faint mischievous smile,
 
-thin delicate eyebrows,
+crimson eyeliner-like markings extending slightly outward from the outer corners of both eyes, one tiny crimson dot directly beneath each eye, mysterious aristocratic appearance,
 
-feminine body, voluptuous figure, large full breasts, narrow waist, slim abdomen, pronounced waist-to-hip ratio, wide rounded hips, full pelvis, thick shapely thighs, soft thighs, long slender legs, delicate shoulders, slender arms, soft feminine curves, balanced body proportions, 1.5::glossy skin, glittering skin::,
-
-large hoop earrings,
-
-gyaru decora nails, extravagant decorated long nails,
-
-layered rings,`,
-    outfitPrompt: `pale pink fitted long-sleeved top, plunging V-neckline, slightly sheer fabric, delicate lace details, visible white triangular bralette, light blue low-rise denim micro shorts, distressed denim, frayed hem, rolled waistband, unbuttoned shorts, unzipped fly, white high-cut bikini briefs with exposed crisscross waist straps, chunky platform sneakers, white choker, silver cross necklace`,
+ornate long dangling Japanese earrings, elaborate antique gold floral ear ornaments, long narrow ivory talisman-shaped pendants with delicate red inscriptions, thin crimson hanging cords, tiny gold tassels and bells, symmetrical matching earrings,`,
+    outfitPrompt: `luxurious black layered Japanese kimono, asymmetrical overlapping collar, white inner collar, long flowing black haori coat, structured jinbaori-inspired outer layer, wide sleeves with deep crimson lining, dark navy pleated hakama, elaborate crimson kumihimo waist cords, decorative gold knots, antique gold embroidery, subtle Japanese family crests, ornate metal ornaments, hanging embroidered talisman cases, black lacquered traditional zori sandals, black tabi socks, elegant aristocratic samurai aesthetic,`,
     negativePrompt: ``,
 },
 {
