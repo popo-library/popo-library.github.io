@@ -118,6 +118,45 @@ thick cross-shaped scar on under cheek, thin eyebrows, fine upper eyelashes, no 
     negativePrompt: ``,
   },
       {
+    id: "zeno",
+    name: "ゼノ",
+    image: "/images/characters/zeno.webp",
+    description: `身長：177cm`,
+
+    profile: [
+      { label: "NAME", value: "ゼノ" },
+      { label: "AGE", value: "25" },
+      { label: "GENDER", value: "男" },
+      { label: "SPECIES", value: "赤狐" },
+    ],
+
+    prompt: `boy, adult male, fox kemonomimi, beautiful bishounen, androgynous beauty, slender tall physique, slim waist, graceful masculine proportions,
+
+pale porcelain skin, delicate oval face, softly tapered jawline, thin straight eyebrows, delicate nose, small fangs,
+
+deep crimson red hair, dark cherry red hair, burgundy shadows, vivid scarlet highlights,
+
+1.25::voluminous shaggy wolf cut, thick layered hair, asymmetrical parted bangs, long curved side bangs framing cheekbones, outward-flipped hair tips, elongated layered nape hair::,
+
+1.25::large pointed fox ears, deep crimson red fox ears, black ear tips, soft dark inner ear fur, single large fluffy fox tail, crimson red tail fur, black tail tip::, no human ears,
+
+wide black fabric headband across forehead, red tinted sunglasses resting on top of head, silver sunglasses frame,
+
+1.2::narrow elongated eyes, slightly drooping outer eye corners, half-lidded eyes::, muted olive gray eyes, long delicate eyelashes, soft aegyo-sal,
+
+reddish pink eyeshadow, burgundy eyeliner, reddish under-eye makeup, defined cupid's bow, muted glossy red lips,
+
+two small star-shaped face stickers beneath one eye, black star and orange star, multiple silver fox ear piercings, silver ear rings, dangling geometric earrings,
+
+black nail polish, silver rings,`,
+    outfitPrompt: `black leather choker with oversized silver spikes, large silver O-ring at center of choker, layered silver chain necklaces,
+
+black and crimson street punk fashion, black high-neck sleeveless top, oversized red and black distressed knitted sweater, exposed shoulders, extra-long loose sleeves, irregular abstract knit pattern, ribbed cuffs,
+
+baggy black cargo pants, dark red contrast stitching, asymmetric utility straps, silver grommet belt, hanging waist chains, chunky black platform combat boots`,
+    negativePrompt: ``,
+},
+      {
     id: "vincent",
     name: "ヴィンセント",
     image: "/images/characters/vincent.webp",
