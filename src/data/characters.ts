@@ -117,6 +117,160 @@ thick cross-shaped scar on under cheek, thin eyebrows, fine upper eyelashes, no 
     outfitPrompt: `industrial work jumpsuit, jumpsuit worn halfway down, upper half of jumpsuit tied around waist, fitted sleeveless tank top, military combat boots`,
     negativePrompt: ``,
   },
+     {
+    id: "yuri",
+    name: "ユリ",
+    image: "/images/characters/yuri.webp",
+    description: `身長：181cm`,
+
+    profile: [
+      { label: "NAME", value: "ユリ" },
+      { label: "AGE", value: "26" },
+      { label: "GENDER", value: "男" },
+      { label: "SPECIES", value: "黒鳥" },
+    ],
+
+    prompt: `boy, adult male, handsome contemporary dancer, black swan beastman, avian humanoid, human facial features,
+
+1.5::powerful muscular build, broad shoulders, full pectorals, thick deltoids, narrow waist, heavily muscular thighs, strong calves::,
+1.6::pitch-black skin across entire body, pitch-black face and neck, black hands and bare feet, subtle cool charcoal highlights on skin::,
+elongated masculine face, defined jaw, beauty mark beneath one eye,
+
+1.5::jet-black hair, collarbone-length wavy hair, loose 6:4 part, damp separated strands, one curved lock falling across the cheek::,
+
+1.7::a pair of small black feathered ear-wings replacing human ears, rooted at ear level on both sides of the head, swept backward along the sides of the head, layered pointed feathers, ear-wings clearly visible through the hair::,
+
+1.3::narrow sleepy eyes, long eyelashes, muted burgundy irises, thin eyebrows::, relaxed lips, quiet focused expression,
+
+1.6::one pair of large black swan wings growing from the upper back, layered charcoal-black plumage, white primary flight feathers visible under the wings::,
+short curled black feathers along the nape, fine black plumage along the outer shoulders,`,
+    outfitPrompt: `fitted black sleeveless mock-neck top, high-waisted wide-leg dance trousers, sheer black wrap tied at the hip, barefoot,`,
+    negativePrompt: ``,
+},
+
+   {
+    id: "weiss",
+    name: "ヴァイス",
+    image: "/images/characters/weiss.webp",
+    description: `身長：189cm`,
+
+    profile: [
+      { label: "NAME", value: "ヴァイス" },
+      { label: "AGE", value: "27" },
+      { label: "GENDER", value: "男" },
+      { label: "SPECIES", value: "人間" },
+    ],
+
+    prompt: `boy, adult male, exceptionally tall man, mature masculine beauty,
+
+1.3::large muscular physique, broad upper body, wide square shoulders, thick torso, muscular arms, thick muscular thighs::,
+
+unnaturally pale ivory skin, deep-set eyes, faint dark circles, pale lips,
+
+1.3::ash white hair, thick layered medium-length hair, messy wolf cut, irregular choppy ends, long asymmetrical bangs partially covering one eye::,
+
+1.4::deep burgundy red eyes, narrow horizontal eyes, tiny pupils, dull irises, matte eyes, thin pale eyebrows::,
+
+ silver chain necklace, black stud earrings,
+
+expressionless face, vacant gaze, emotionless demeanor, eerie stillness,`,
+    outfitPrompt: `black high-neck shirt, oversized dark gray long coat, heavy black trousers, leather boots,`,
+    negativePrompt: ``,
+},
+
+ {
+    id: "rose",
+    name: "ローズ",
+    image: "/images/characters/rose.webp",
+    description: `身長：173cm`,
+
+    profile: [
+      { label: "NAME", value: "ローズ" },
+      { label: "AGE", value: "35" },
+      { label: "GENDER", value: "女" },
+      { label: "SPECIES", value: "人間" },
+    ],
+
+    prompt: `girl, adult woman, mature beautiful woman, elegant feminine beauty, tall stature,
+
+1.4::voluptuous curvy figure, enormous breasts, full bust, narrow waist, wide hips, thick thighs, hourglass figure::,
+
+pale ivory skin, refined oval face, delicate nose, defined cupid's bow, muted rose-colored lips,
+
+1.3::deep black plum hair, long voluminous wavy hair, asymmetrical side part, thick cascading waves, long face-framing bangs::,
+
+1.4::large downturned eyes, heavily lowered upper eyelids, half-lidded eyes, sleepy eyes, muted golden irises, thick long upper eyelashes, abundant lower eyelashes::,
+
+thin arched eyebrows, subtle burgundy eyeshadow, delicate beauty mark beneath eye,
+
+subtle knowing smile, languid expression, refined demeanor, calculating gaze, unsettling gentleness,
+
+sinister elegance, sophisticated charm, unreadable intentions, ominous feminine beauty`,
+    outfitPrompt: `black satin blouse, deep burgundy high-waisted long skirt, fitted waist, antique gold earrings, gemstone rings, elegant black gloves,`,
+    negativePrompt: ``,
+},
+
+  
+          {
+    id: "knox",
+    name: "ノックス",
+    image: "/images/characters/knox.webp",
+    description: `身長：185cm`,
+
+    profile: [
+      { label: "NAME", value: "ノックス" },
+      { label: "AGE", value: "24" },
+      { label: "GENDER", value: "男" },
+      { label: "SPECIES", value: "人間" },
+    ],
+
+    prompt: `boy, adult male, mature handsome man, very tall stature,
+
+1.4::massive muscular physique, exceptionally thick shoulders, enormous pectorals, powerful upper arms::, narrow waist, pale ash-toned skin,
+
+1.4::gradient hair, black hair, silver hair, black-to-silver gradient hair::, black roots, silver hair tips, smooth color transition from black roots to bright silver ends,
+
+1.4::slicked back hair, swept back hair, hair slicked back::,
+1.3::mullet, asymmetrical hair, side part::,
+1.4::forehead, hair pulled back from forehead::,
+1.3::single forelock, lip-length bangs::,
+curved bangs falling over one side of forehead, bangs ending at lip level, tapered bang tips,
+hair between eyes, swept-back side hair, exposed ears, voluminous hair, layered hair, outward-flipped hair ends, long thin nape locks, feathered hair at nape, hair ending at base of neck,
+
+1.3::solid black irises, narrow sanpaku eyes, heavy upper eyelids, no eye highlights::, long dark eyelashes, thin eyebrows, prominent nose bridge, angular masculine face, slightly sunken cheeks, faintly upturned mouth corners, relaxed facial expression,
+
+1.3::solid black tattoo covering one forearm and hand, fragmented black ink gradient extending toward elbow::, abstract jagged tattoo across one shoulder, large black ear tunnels, double bridge piercings, silver lip studs,`,
+    outfitPrompt: `black sleeveless high-neck cropped compression shirt, oversized black leather jacket with torn lining, exposed shoulders, extremely wide black cargo trousers, thick industrial metal belt, hanging leather straps, oversized steel-toe platform boots,
+
+hardcore underground punk fashion, striking masculine beauty,`,
+    negativePrompt: ``,
+},
+
+        {
+    id: "knox",
+    name: "ノックス",
+    image: "/images/characters/knox.webp",
+    description: `身長：`,
+
+    profile: [
+      { label: "NAME", value: "リミエル" },
+      { label: "AGE", value: "??" },
+      { label: "GENDER", value: "??" },
+      { label: "SPECIES", value: "神" },
+    ],
+
+    prompt: `(本体)
+    original deity, divine feline creature, supernatural cat, non-humanoid creature, quadruped, 1.3::elegant feline anatomy, slender elongated body, graceful long legs, large pointed feline ears, exceptionally long flowing tail::, deep midnight blue fur, soft pearlescent ivory fur on chest and underside, silky fine fur, subtle iridescent blue and lavender highlights, 1.4::almond-shaped eyes, pale opalescent lavender-blue irises, luminous white vertical slit pupils::, mysterious gaze, serene expression, incomplete geometric ring marking on forehead, delicate silver markings along cheeks and limbs, luminous markings embedded in fur, long flowing tail gradually dissolving into translucent opalescent particles, floating silver ornaments around neck and tail, fragmented geometric rings suspended around body, gravity-defying decorative ribbons, ethereal presence, otherworldly beauty, subtle divine radiance, mysterious and majestic atmosphere, original fantasy creature design
+    
+    (男性形態)
+    boy, adult male, original deity, divine humanoid, ethereal bishounen, androgynous beauty, otherworldly handsome face,  tall stature, slender toned physique, elegant body proportions, long limbs, narrow waist, graceful fingers, pearlescent ivory skin,  1.3::long voluminous midnight blue hair, flowing layered hair, soft irregular waves, asymmetrical face-framing bangs, ivory white underlights, translucent opalescent hair tips::,  1.4::large pointed feline ears, midnight blue ear fur, pearlescent ivory inner ear fur, delicate ear tufts::, no human ears,  1.4::narrow almond-shaped feline eyes, pale opalescent lavender-blue irises, luminous white vertical slit pupils, long delicate eyelashes::,  refined facial features, delicate straight nose, soft pale lips, subtle lavender eyeshadow, serene enigmatic expression,  incomplete geometric ring marking on forehead, delicate silver markings beneath eyes, luminous geometric markings along neck and hands,  1.4::floating geometric silver neck ornament, fragmented metallic rings encircling the neck, disconnected angular silver segments suspended around the neck, visible gaps between each segment, levitating collar, subtle opalescent glow::,  layered midnight blue and pearlescent ivory garments, asymmetrical draped fabric, open neckline, fitted inner garment, flowing wide sleeves, translucent iridescent fabric, exposed shoulders, elegant silver waist ornaments,  floating silver jewelry, fragmented geometric rings suspended behind shoulders, gravity-defying ribbons, fabric edges dissolving into luminous particles,  ethereal beauty, supernatural elegance, quiet authority, mysterious divine presence, original fantasy costume design,
+    
+    (女性形態)
+    girl, adult female, original deity, divine humanoid, ethereal feminine beauty, otherworldly beautiful face,  tall stature, slender feminine physique, elegant body proportions, long limbs, narrow waist, soft feminine curves, graceful fingers, pearlescent ivory skin,  1.3::long voluminous midnight blue hair, flowing layered hair, soft irregular waves, asymmetrical face-framing bangs, ivory white underlights, translucent opalescent hair tips::,  1.4::large pointed feline ears, midnight blue ear fur, pearlescent ivory inner ear fur, delicate ear tufts::, no human ears,  1.4::narrow almond-shaped feline eyes, pale opalescent lavender-blue irises, luminous white vertical slit pupils, long delicate upper and lower eyelashes::,  refined feminine facial features, delicate straight nose, soft pale lips, subtle lavender eyeshadow, serene enigmatic expression,  incomplete geometric ring marking on forehead, delicate silver markings beneath eyes, luminous geometric markings along neck and hands,  1.4::floating geometric silver neck ornament, fragmented metallic rings encircling the neck, disconnected angular silver segments suspended around the neck, visible gaps between each segment, levitating collar, subtle opalescent glow::,  layered midnight blue and pearlescent ivory garments, asymmetrical flowing dress, elegantly draped fabric, open neckline, fitted bodice, flowing wide sleeves, translucent iridescent fabric, exposed shoulders, layered flowing skirt, elegant silver waist ornaments,  floating silver jewelry, fragmented geometric rings suspended behind shoulders, gravity-defying ribbons, fabric edges dissolving into luminous particles,  ethereal beauty, supernatural elegance, quiet authority, mysterious divine presence, original fantasy costume design,`,
+    outfitPrompt: ``,
+    negativePrompt: ``,
+},
+
       {
     id: "zeno",
     name: "ゼノ",
