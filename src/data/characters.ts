@@ -253,6 +253,7 @@ hardcore underground punk fashion, striking masculine beauty,`,
     id: "limiel",
     name: "リミエル",
     image: "/images/characters/limiel.webp",
+    category: "【ペアあり】",
     description: `身長：`,
 
     profile: [
@@ -317,6 +318,7 @@ baggy black cargo pants, dark red contrast stitching, asymmetric utility straps,
     id: "vincent",
     name: "ヴィンセント",
     image: "/images/characters/vincent.webp",
+    category: "【ペアあり】",
     description: `身長：189cm`,
 
     profile: [
@@ -422,6 +424,7 @@ whimsical vintage toy aesthetic, pastel colors, handmade textile texture,`,
     id: "patch",
     name: "パッチ",
     image: "/images/characters/patch.webp",
+    category: "【ペアあり】",
     description: `身長：181cm`,
 
     profile: [
@@ -453,6 +456,7 @@ antique handmade toy aesthetic, muted earthy colors, detailed textile texture,`,
     id: "raven",
     name: "レイヴン",
     image: "/images/characters/raven.webp",
+    category: "【ペアあり】",
     description: "身長：193cm\n傭兵",
 
     profile: [
@@ -487,7 +491,9 @@ untattooed upper face,
     name: "雨森 露葉",
     furigana: "あめもり     つゆは",
     image: "/images/characters/tsuyuha.webp",
-    description: `身長：130cm`,
+    category: "【ペアあり】",
+    description: `身長：130cm
+私立南華夜部恵学園の生徒`,
 
     profile: [
       { label: "NAME", value: "雨森 露葉" },
