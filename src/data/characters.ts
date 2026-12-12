@@ -152,6 +152,7 @@ short curled black feathers along the nape, fine black plumage along the outer s
     id: "weiss",
     name: "ヴァイス",
     image: "/images/characters/weiss.webp",
+    category: "【ペアあり】",
     description: `身長：189cm`,
 
     profile: [
@@ -182,6 +183,7 @@ expressionless face, vacant gaze, emotionless demeanor, eerie stillness,`,
     id: "rose",
     name: "ローズ",
     image: "/images/characters/rose.webp",
+    category: "【ペアあり】",
     description: `身長：173cm`,
 
     profile: [
@@ -215,6 +217,7 @@ sinister elegance, sophisticated charm, unreadable intentions, ominous feminine 
     id: "knox",
     name: "ノックス",
     image: "/images/characters/knox.webp",
+    category: "【ペアあり】",
     description: `身長：185cm`,
 
     profile: [
@@ -247,9 +250,9 @@ hardcore underground punk fashion, striking masculine beauty,`,
 },
 
         {
-    id: "knox",
-    name: "ノックス",
-    image: "/images/characters/knox.webp",
+    id: "limiel",
+    name: "リミエル",
+    image: "/images/characters/limiel.webp",
     description: `身長：`,
 
     profile: [
