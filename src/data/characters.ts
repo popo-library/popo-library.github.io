@@ -279,6 +279,7 @@ hardcore underground punk fashion, striking masculine beauty,`,
     id: "zeno",
     name: "ゼノ",
     image: "/images/characters/zeno.webp",
+    category: "【ペアあり】",
     description: `身長：177cm`,
 
     profile: [
@@ -794,7 +795,7 @@ delicate, uncanny, elegant, melancholic, dark fairytale atmosphere,`,
     id: "onett",
     name: "オネット",
     image: "/images/characters/onett.webp",
-    category: "",
+    category: "【ペアあり】",
     description: `人間身長：181cm
     人形身長：21cm`,
 
@@ -1134,7 +1135,7 @@ Face: 1.3::large round puppy eyes, strongly downturned outer eye corners::, roun
     name: "蓮司",
     furigana: "れんじ",
     image: "/images/characters/dk.webp",
-    category: "",
+    category: "【ペアあり】",
     description: `身長：190cm`,
 
     profile: [
