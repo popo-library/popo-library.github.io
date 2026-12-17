@@ -329,24 +329,20 @@ baggy black cargo pants, dark red contrast stitching, asymmetric utility straps,
       { label: "SPECIES", value: "人間" },
     ],
 
-    prompt: `adult male, mature masculine face, handsome man, towering stature, dark tan skin,
+    prompt: `adult male, mature bishounen, beautiful male face, elegant facial features, refined beauty, tall stature,
 
-1.4::massive muscular build, broad shoulders, thick neck, enormous pectorals, thick muscular arms, narrow waist::,
+1.4::massive muscular physique, broad shoulders, enormous pectoral muscles, thick muscular arms, thick neck, narrow waist, muscular thighs::,
 
-angular jawline, thick eyebrows, narrow eyes, pale amber eyes, clean-shaven,
+fair skin, refined jawline, straight nose, delicate lips, long eyelashes,
 
-1.3::ash gray hair, shoulder-length straight hair, middle part, long face-framing strands::,
+1.5::very thin eyebrows, pencil-thin eyebrows, slender gently curved eyebrows, finely shaped eyebrows::,
 
-1.5::solid matte black skin pigmentation covering entire neck, throat, chin, jawline and lower face up to cheekbones, seamless black coloration, plain unpatterned black neck, softly faded gradient edges, pigmentation ending above collarbones::,
+pale champagne gold eyes, narrow almond-shaped eyes, smiling eyes, subtle knowing smile, mischievous gaze, sophisticated charm, sadistic undertone,
 
-1.4::ivory white anatomical skull jawbone tattoo over blackened lower face, symmetrical skeletal teeth across mouth and cheeks, white mandible design following natural jawline::,
+1.3::deep burgundy brown hair, loosely slicked-back hair, voluminous swept-back hairstyle, slightly disheveled hair, exposed forehead, a few loose strands falling over forehead::,`,
+    outfitPrompt: `dark charcoal business suit, fitted white dress shirt, dark burgundy necktie, tailored suit jacket, dress pants, black leather dress shoes,
 
-1.4::jet black skin pigmentation starting from fingertips, completely black fingers and fingernails, black palms, continuous black coloration covering both hands, wrists, forearms and upper arms, gradually fading into natural skin tone across shoulders, smooth gradient transition::,
-
-untattooed upper face,
-
-1.3::charcoal gray sleeveless compression shirt, round neckline, clearly defined neckline seam, visible fabric texture, distinct separation between skin and clothing::,`,
-    outfitPrompt: `dark olive tactical harness, utility belt, black cargo pants, fingerless gloves, combat boots, dog tags, battle scars`,
+silver wristwatch, silver cufflinks, elegant businessman`,
     negativePrompt: ``,
 },
       {
