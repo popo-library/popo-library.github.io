@@ -117,6 +117,225 @@ thick cross-shaped scar on under cheek, thin eyebrows, fine upper eyelashes, no 
     outfitPrompt: `industrial work jumpsuit, jumpsuit worn halfway down, upper half of jumpsuit tied around waist, fitted sleeveless tank top, military combat boots`,
     negativePrompt: ``,
   },
+               {
+    id: "aldric",
+    name: "アルドリック",
+    image: "/images/characters/aldric.webp",
+    description: `身長：198cm
+王国軍騎士団長`,
+
+    profile: [
+      { label: "NAME", value: "アルドリック" },
+      { label: "AGE", value: "29" },
+      { label: "GENDER", value: "男" },
+      { label: "SPECIES", value: "人間" },
+    ],
+
+    prompt: `boy, young adult male, exceptionally handsome man, youthful masculine face, fantasy soldier, warrior,
+
+1.5::very tall male, massive muscular physique, exceptionally broad shoulders, thick muscular neck, massive pectorals, thick muscular arms, defined abs, narrow waist::,
+
+1.4::youthful handsome masculine face, defined jawline, refined facial features, high straight nose bridge::, warm beige skin, clean-shaven,
+
+1.5::jet-black hair, short tousled hair, thick layered hair, moderately voluminous crown, slightly spiky hair tips, short irregular bangs, subtle 5:5 center-parted bangs::, naturally textured hair, short nape,
+
+1.4::deep crimson right eye, narrow almond-shaped eye, slightly drooping outer corner, straight thick eyebrows::,
+
+1.7::left eye permanently closed, extensive healed burn scar extending from the left forehead across the left eyebrow and around the left eye, irregular textured burn scar tissue::,
+
+1.5::thick old scar extending from the right jawline to the right cheek::,
+
+1.5::long nearly vertical diagonal surgical scar on the left side of the neck, visible healed stitch marks::,
+
+1.5::expressionless, emotionless face, neutral expression, relaxed eyebrows, closed mouth::,`,
+    outfitPrompt: `dark charcoal fantasy military uniform, open collar, heavy steel shoulder armor, reinforced leather armor, antique silver military insignia, thick leather belts, armored gauntlets, dark crimson half-cape, military trousers, heavy combat boots,`,
+    negativePrompt: ``,
+},
+
+               {
+    id: "kotsuki",
+    name: "小月",
+    image: "/images/characters/kotsuki.webp",
+    description: `身長：148cm
+月宮の薬菓職人`,
+
+    profile: [
+      { label: "NAME", value: "小月" },
+      { label: "AGE", value: "108" },
+      { label: "GENDER", value: "女" },
+      { label: "SPECIES", value: "月兎" },
+    ],
+
+    prompt: `girl, young adult woman, beautiful moon rabbit beastwoman, kemonomimi, human face, human body, petite stature, slender curvy figure, soft porcelain skin, round cheeks, delicate facial features,
+
+1.6::pure white hair, fluffy rounded bob cut, inward-curled hair ends, curved asymmetrical bangs, two small braided hair loops::,
+
+1.6::two exceptionally long white rabbit ears, soft fluffy ears, gently curved ear tips, pale pink inner ears::, small round rabbit tail, no human ears,
+
+large round ruby red eyes, long white eyelashes, tiny fang, curious expression,`,
+    outfitPrompt: `gold crescent moon forehead ornament, pale yellow and white layered flowing robes, translucent flowing sleeves, embroidered cloud patterns, mint green waist sash, tiny golden bells, white embroidered shoes,`,
+    negativePrompt: ``,
+},
+
+               {
+    id: "morgana",
+    name: "モルガナ",
+    image: "/images/characters/morgana.webp",
+    description: `身長：178cm
+黒い月の魔女`,
+
+    profile: [
+      { label: "NAME", value: "モルガナ" },
+      { label: "AGE", value: "??" },
+      { label: "GENDER", value: "女" },
+      { label: "SPECIES", value: "魔女" },
+    ],
+
+    prompt: `girl, adult woman, beautiful gothic witch,
+
+1.4::tall curvaceous figure, large breasts, slender waist, wide hips, long legs::,
+
+cool pale skin, sharp delicate facial features,
+
+1.5::jet-black hair, extremely long straight hair, thick blunt bangs, long hime cut sidelocks, silky glossy hair::,
+
+1.5::narrow upturned eyes, vivid violet irises, golden crescent-shaped pupils, long thick eyelashes::,
+
+dark plum lipstick, faint mocking smile,
+
+1.7::oversized black witch hat, dramatically curved crescent-shaped brim, bent pointed crown, dangling golden stars and crystal ornaments::,`,
+    outfitPrompt: `black lace high-neck dress, fitted velvet bodice, asymmetrical layered skirt, translucent purple overskirt, black corset belt, pointed ankle boots, golden claw rings,`,
+    negativePrompt: ``,
+},
+
+             {
+    id: "lunaire",
+    name: "リュネール",
+    image: "/images/characters/lunaire.webp",
+    description: `身長：183cm
+月光から生まれた精霊`,
+
+    profile: [
+      { label: "NAME", value: "リュネール" },
+      { label: "AGE", value: "??" },
+      { label: "GENDER", value: "男" },
+      { label: "SPECIES", value: "放浪の道化師" },
+    ],
+
+    prompt: `boy, adult male, ethereal moon-themed pierrot, melancholic celestial clown, very tall slender male, elegant elongated proportions, narrow waist, long delicate fingers, pale cool-toned skin, refined androgynous handsome face,
+
+1.5::silvery lavender hair, silky straight long hair reaching the waist, loose low ponytail, long asymmetrical bangs partially covering one eye, thin face-framing strands::,
+
+1.4::large drooping eyes, heavily lowered upper eyelids, muted midnight blue irises, golden crescent-shaped pupils, long white eyelashes::,
+
+1.5::small golden crescent moon makeup beneath right eye, three tiny golden stars beneath left eye, faint blue vertical clown eyeliner::,
+
+slightly parted lips, sleepy melancholic expression, distant dreamy gaze,`,
+    outfitPrompt: `oversized ivory pierrot blouse, translucent layered ruff collar, enormous flowing balloon sleeves, three dark navy pompom buttons, wide midnight blue satin waistband, loose ivory trousers, pointed navy shoes, delicate golden star ornaments, long drooping nightcap with a golden crescent ornament,`,
+    negativePrompt: ``,
+},
+
+           {
+    id: "lysian",
+    name: "リシアン",
+    image: "/images/characters/lysian.webp",
+    description: `身長：189cm`,
+
+    profile: [
+      { label: "NAME", value: "リシアン" },
+      { label: "AGE", value: "284" },
+      { label: "GENDER", value: "男" },
+      { label: "SPECIES", value: "インキュバス" },
+    ],
+
+    prompt: `boy, adult male, incubus, tall slender muscular man, lean defined physique, firm rounded pectorals, toned abdomen, defined collarbones, narrow waist, elegant long limbs,
+
+cool ivory skin, glossy skin, opalescent pearlescent skin, icy lavender shimmer,
+
+1.4::silver white hair, long silky layered hair, loose high half-up ponytail, swept-back front hair, two long wavy frontal strands, pale lilac gradient hair tips::,
+
+refined masculine face, narrow drooping eyes, pale icy blue irises, long white eyelashes, soft arched eyebrows, straight nose, glossy lips, sleepy teasing smile,
+
+small pale violet heart tattoos beneath both eyes,
+
+two slender translucent lavender crystal horns, silver heart-shaped ring around only one horn, pointed ears,
+
+ivory bat wings, 1.5::translucent icy lavender lace wing membranes, delicate heart-shaped floral lace patterns::, fine silver chains, pearl ornaments, pale blue satin ribbons, decorative silver rings,
+
+long pale lavender demon tail, translucent heart-shaped tail tip, silver tail rings, white satin ribbon,
+
+1.5::corset piercings on both bare upper arms, silver dermal eyelets, icy lavender ribbons threaded in two or three widely spaced crisscrosses, tied into small bows::,
+
+long silver earrings, crystal heart pendant, delicate ribbon choker,
+
+delicate silver nipple ring piercings, pale lavender heart-shaped magical marking on lower abdomen,`,
+    outfitPrompt: `open-front white silk bolero, bare chest, detached flowing sleeves, fitted lavender waist corset, low-rise ivory trousers, translucent lace hip drape, pearl body chains, silver heeled boots,`,
+    negativePrompt: ``,
+},
+
+         {
+    id: "vivi",
+    name: "ヴィヴィ",
+    image: "/images/characters/vivi.webp",
+    description: `身長：157cm`,
+
+    profile: [
+      { label: "NAME", value: "ヴィヴィ" },
+      { label: "AGE", value: "127" },
+      { label: "GENDER", value: "女" },
+      { label: "SPECIES", value: "サキュバス" },
+    ],
+
+    prompt: `girl, adult woman, succubus, petite voluptuous figure, full rounded breasts, narrow waist, wide hips, plump thighs, soft lower belly,
+
+1.4::pale dusty pink skin, glossy pearlescent skin::,
+
+dusty rose pink hair, fluffy shoulder-length curly bob, 6:4 part, short curly bangs, lifted roots, charcoal black inner hair, two small messy buns,
+
+heterochromia, lavender right eye, crimson left eye, long eyelashes, sleepy mischievous eyes, playful smirk, tiny fang, small pink heart tattoos beneath both eyes,
+
+small curved black demon horns with pink tips, silver heart ring around one horn, pointed ears,
+
+1.5::small black bat wings, translucent pink lace membranes, heart-shaped lace patterns::, pink ribbon bows, dangling silver chains and rings,
+
+long black demon tail, heart-shaped tail tip, pink ribbon, decorative silver rings,
+
+1.4::pink corset piercings on both upper arms, silver eyelets, loosely crisscrossed satin ribbons::, 1.7::succubus tattoo, womb tattoo, pink symmetrical heart-shaped demonic sigil centered on lower abdomen, ornate curled markings extending outward, tattoo clearly visible on bare skin below navel::,
+
+-1.5::long bangs, straight bangs, long sidelocks, dense corset lacing, excessive piercings, wounds, muscular abdomen::,`,
+    outfitPrompt: `black velvet underboob corset top, covered nipples, scalloped pink lace trim, asymmetrical ruffled miniskirt, mismatched stockings, platform mary janes, heart earrings, velvet ribbon choker,
+
+romantic gothic lolita fashion, dusty pink and charcoal black palette,`,
+    negativePrompt: ``,
+},
+
+       {
+    id: "aurelia",
+    name: "アウレリア",
+    image: "/images/characters/aurelia.webp",
+    description: `身長：176cm
+白骨聖女`,
+
+    profile: [
+      { label: "NAME", value: "アウレリア" },
+      { label: "AGE", value: "??" },
+      { label: "GENDER", value: "女" },
+      { label: "SPECIES", value: "白骨聖女" },
+    ],
+
+    prompt: `girl, adult woman, artificial saint, skeletal angel motif, ethereal mature beauty, tall graceful figure, naturally full breasts, curvy silhouette, ivory white skin,
+
+1.4::long platinum blonde hair, voluminous soft waves, loose half-up hairstyle, parted bangs, delicate face-framing strands::,
+
+pale golden eyes, white eyelashes, drooping eyes, serene expression, glossy nude lips,
+
+1.5::delicate golden stitches embedded in her skin, gold-thread stitched seams across collarbones, waist, upper arms and thighs::,
+
+1.6::champagne gold metallic vertebrae ornament running along her back, ivory skeletal wings with golden mechanical joints, anatomically shaped exposed wing bones, long ivory segmented skeletal tail adorned with tiny golden rings::,`,
+    outfitPrompt: `1.4::ivory silk underboob top, curved underbust cutout, covered nipples, ornate gold embroidery::, flowing asymmetrical skirt, delicate gold body chains, detached sheer sleeves, ivory heeled boots,`,
+    negativePrompt: ``,
+},
+
      {
     id: "yuri",
     name: "ユリ",
