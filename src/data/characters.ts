@@ -121,6 +121,7 @@ thick cross-shaped scar on under cheek, thin eyebrows, fine upper eyelashes, no 
     id: "aldric",
     name: "アルドリック",
     image: "/images/characters/aldric.webp",
+    category: "【ペアあり】",
     description: `身長：198cm
 王国軍騎士団長`,
 
@@ -212,6 +213,7 @@ dark plum lipstick, faint mocking smile,
     id: "lunaire",
     name: "リュネール",
     image: "/images/characters/lunaire.webp",
+    category: "【ペアあり】",
     description: `身長：183cm
 月光から生まれた精霊`,
 
@@ -239,6 +241,7 @@ slightly parted lips, sleepy melancholic expression, distant dreamy gaze,`,
     id: "lysian",
     name: "リシアン",
     image: "/images/characters/lysian.webp",
+    category: "【ペアあり】",
     description: `身長：189cm`,
 
     profile: [
