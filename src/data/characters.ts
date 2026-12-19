@@ -132,23 +132,23 @@ thick cross-shaped scar on under cheek, thin eyebrows, fine upper eyelashes, no 
       { label: "SPECIES", value: "人間" },
     ],
 
-    prompt: `boy, young adult male, exceptionally handsome man, youthful masculine face, fantasy soldier, warrior,
+    prompt: `boy, young adult male, exceptionally handsome man, fantasy soldier, warrior,
 
-1.5::very tall male, massive muscular physique, exceptionally broad shoulders, thick muscular neck, massive pectorals, thick muscular arms, defined abs, narrow waist::,
+1.4::very tall male, massive muscular physique, exceptionally broad shoulders, thick muscular neck, massive pectorals, thick muscular arms::, defined abs, narrow waist,
 
-1.4::youthful handsome masculine face, defined jawline, refined facial features, high straight nose bridge::, warm beige skin, clean-shaven,
+youthful masculine face, defined jawline, refined facial features, high straight nose bridge, warm beige skin, clean-shaven,
 
-1.5::jet-black hair, short tousled hair, thick layered hair, moderately voluminous crown, slightly spiky hair tips, short irregular bangs, subtle 5:5 center-parted bangs::, naturally textured hair, short nape,
+jet-black hair, 1.3::short tousled layered hair, moderately voluminous crown, slightly spiky hair tips, short irregular bangs, subtle 5:5 center-parted bangs::, naturally textured hair, short nape,
 
-1.4::deep crimson right eye, narrow almond-shaped eye, slightly drooping outer corner, straight thick eyebrows::,
+1.3::deep crimson right eye, narrow almond-shaped eye, slightly drooping outer corner::, straight thick eyebrows,
 
-1.7::left eye permanently closed, extensive healed burn scar extending from the left forehead across the left eyebrow and around the left eye, irregular textured burn scar tissue::,
+1.6::left eye permanently closed, extensive healed burn scar extending from the left forehead across the left eyebrow and around the left eye::, irregular textured burn scar tissue,
 
-1.5::thick old scar extending from the right jawline to the right cheek::,
+1.3::thick old scar extending from the right jawline to the right cheek::,
 
-1.5::long nearly vertical diagonal surgical scar on the left side of the neck, visible healed stitch marks::,
+1.4::long nearly vertical diagonal surgical scar on the left side of the neck, visible healed stitch marks::,
 
-1.5::expressionless, emotionless face, neutral expression, relaxed eyebrows, closed mouth::,`,
+1.2::expressionless, neutral expression::, relaxed eyebrows,`,
     outfitPrompt: `dark charcoal fantasy military uniform, open collar, heavy steel shoulder armor, reinforced leather armor, antique silver military insignia, thick leather belts, armored gauntlets, dark crimson half-cape, military trousers, heavy combat boots,`,
     negativePrompt: ``,
 },
