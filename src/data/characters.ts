@@ -323,7 +323,7 @@ romantic gothic lolita fashion, dusty pink and charcoal black palette,`,
       { label: "NAME", value: "アウレリア" },
       { label: "AGE", value: "??" },
       { label: "GENDER", value: "女" },
-      { label: "SPECIES", value: "白骨聖女" },
+      { label: "SPECIES", value: "人工生命体" },
     ],
 
     prompt: `girl, adult woman, artificial saint, skeletal angel motif, ethereal mature beauty, tall graceful figure, naturally full breasts, curvy silhouette, ivory white skin,
