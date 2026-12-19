@@ -316,6 +316,7 @@ romantic gothic lolita fashion, dusty pink and charcoal black palette,`,
     id: "aurelia",
     name: "アウレリア",
     image: "/images/characters/aurelia.webp",
+    category: "【ペアあり】",
     description: `身長：176cm
 白骨聖女`,
 
@@ -743,6 +744,7 @@ pale lime green hair, translucent mint green hair tips, glossy jelly-like hair, 
     id: "rubel",
     name: "ルベル",
     image: "/images/characters/rubel.webp",
+    category: "【ペアあり】",
     description: `身長：197cm`,
 
     profile: [
@@ -927,7 +929,7 @@ white moth wings, delicate feathery wings, pale cream color palette,`,
     id: "aron",
     name: "アロン",
     image: "/images/characters/aron.webp",
-    category: "",
+    category: "【ペアあり】",
     description: `身長：301cm
     住処：神秘の森`,
 
