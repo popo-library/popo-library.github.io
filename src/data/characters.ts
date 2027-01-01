@@ -117,6 +117,115 @@ thick cross-shaped scar on under cheek, thin eyebrows, fine upper eyelashes, no 
     outfitPrompt: `industrial work jumpsuit, jumpsuit worn halfway down, upper half of jumpsuit tied around waist, fitted sleeveless tank top, military combat boots`,
     negativePrompt: ``,
   },
+                   {
+    id: "kohaku",
+    collection: "pet-tail",
+    name: "茶野 琥珀",
+    furigana: "ちゃの      こはく",
+    image: "/images/characters/kohaku.webp",
+    description: `身長：157cm`,
+
+    profile: [
+      { label: "NAME", value: "茶野 琥珀" },
+      { label: "AGE", value: "13" },
+      { label: "GENDER", value: "男" },
+      { label: "SPECIES", value: "ニシアフパターンレス" },
+    ],
+
+    prompt: `boy, young teenage boy, middle school boy, African fat-tailed gecko beastboy, slightly short stature, slim juvenile physique, smooth warm mocha brown skin, delicate youthful facial features,
+
+1.5::muted milk tea brown hair, straight silky short hair, neat 6:4 parted bangs, softly rounded hair ends, longer sidelocks, subtle caramel underlights::,
+
+1.5::large almond-shaped eyes, gently drooping outer corners, muted olive gold irises, narrow vertical slit pupils, long dark eyelashes::, thin eyebrows, small reserved smile, round glasses,
+
+1.4::uniform caramel brown granular scales along temples, neck and forearms, subtle raised scale texture::,
+
+1.7::short thick plump gecko tail, smooth solid caramel brown coloration, pale cream underside, broad rounded blunt tip, fine granular scales, patternless tail::,`,
+    outfitPrompt: `dark brown knitted sweater vest, white button-up shirt, muted green ribbon tie, charcoal knee-length shorts, brown loafers,  leather school satchel,`,
+    negativePrompt: ``,
+},
+                   {
+    id: "sumi",
+    collection: "pet-tail",
+    name: "茶野 墨",
+    furigana: "ちゃの      すみ",
+    image: "/images/characters/sumi.webp",
+    description: `身長：141cm`,
+
+    profile: [
+      { label: "NAME", value: "茶野 墨" },
+      { label: "AGE", value: "10" },
+      { label: "GENDER", value: "男" },
+      { label: "SPECIES", value: "ニシアフオレオ" },
+    ],
+
+    prompt: `boy, young child boy, African fat-tailed gecko beastboy, short stature, slender juvenile build, pale ivory skin, small angular face, slightly rounded cheeks,
+
+1.5::soft black hair, messy short wolf cut, thick separated bangs, white underlayer, irregular white patches of hair, outward curling ends::,
+
+1.5::large slightly upturned eyes, half-lidded eyes, silver-gray irises, prominent black vertical slit pupils::, thin straight eyebrows, small sharp canine tooth, unimpressed expression,
+
+1.4::fine white granular scales along cheekbones and neck, irregular charcoal black patches on forearms and legs::,
+
+1.7::short oversized fat gecko tail, exceptionally thick bulbous tail, rounded blunt tip, contrasting black and milky white irregular bands, granular reptile skin::,`,
+    outfitPrompt: `oversized black varsity jacket, white graphic t-shirt, charcoal cargo shorts, striped socks, chunky sneakers, silver ear cuffs, headphones around neck,`,
+    negativePrompt: ``,
+},
+                   {
+    id: "mashiro",
+    collection: "pet-tail",
+    name: "茶野 真白",
+    furigana: "ちゃの      ましろ",
+    image: "/images/characters/mashiro.webp",
+    description: `身長：139cm`,
+
+    profile: [
+      { label: "NAME", value: "茶野 真白" },
+      { label: "AGE", value: "10" },
+      { label: "GENDER", value: "男" },
+      { label: "SPECIES", value: "ニシアフアルビノ" },
+    ],
+
+    prompt: `boy, young child boy, albino African fat-tailed gecko beastboy, petite stature, delicate small frame, soft round face, very pale peach skin, naturally flushed cheeks,
+
+1.5::fluffy ivory blonde hair, pale apricot gradient hair tips, short mushroom haircut, softly curved full bangs, rounded sidelocks, two tiny ahoge::,
+
+1.5::large round downturned eyes, translucent pale ruby irises, dark crimson vertical slit pupils, long pale eyelashes::, short pale eyebrows, small pursed lips, timid expression,
+
+1.4::tiny pearl-like granular scales across temples, cheeks and shoulders, faint peach-colored markings::,
+
+1.7::short very fat gecko tail, soft rounded tail silhouette, broad pale peach and ivory bands, rounded blunt tail tip, tiny raised scales::,`,
+    outfitPrompt: `oversized pale pink cardigan, white collared shirt, beige suspender shorts, white crew socks, cream loafers, small plush keychain,`,
+    negativePrompt: ``,
+},
+                   {
+    id: "kanta",
+    collection: "pet-tail",
+    name: "茶野 柑太",
+    furigana: "ちゃの      かんた",
+    image: "/images/characters/kanta.webp",
+    description: `身長：135cm`,
+
+    profile: [
+      { label: "NAME", value: "茶野 柑太" },
+      { label: "AGE", value: "10" },
+      { label: "GENDER", value: "男" },
+      { label: "SPECIES", value: "ニシアフアタンジェリン" },
+    ],
+
+    prompt: `boy, young child boy, African fat-tailed gecko beastboy, short stature, compact energetic build, warm tan skin, round youthful face, freckles across nose,
+
+1.5::vivid tangerine orange hair, short messy spiky hair, fluffy uneven layers, dark cinnamon brown hair tips, short jagged bangs, prominent upward ahoge::,
+
+1.5::large lively golden yellow eyes, rounded eye shape, black vertical slit pupils, bright eye highlights::, thick short eyebrows, mischievous toothy grin, tiny pointed teeth,
+
+1.4::orange granular gecko scales on cheeks, neck, elbows and knees, scattered dark reddish brown spots::,
+
+1.7::short massive chubby gecko tail, thick oval-shaped tail, rounded blunt tip, vivid orange and deep rust brown alternating bands, rough granular scales::,`,
+    outfitPrompt: `oversized yellow and navy windbreaker, white printed t-shirt, loose khaki shorts, high-top sneakers, colorful bandages on knees, backward baseball cap,`,
+    negativePrompt: ``,
+},
+
                  {
     id: "ramu",
     collection: "serval-gals",
