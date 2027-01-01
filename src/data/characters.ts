@@ -189,7 +189,7 @@ large gold hoop earrings, sake gourd, rope bracelets, playful wild appearance,`,
     id: "tookaki",
     collection: "oni",
     name: "桃花鬼",
-    image: "/images/characters/t tookaki.webp",
+    image: "/images/characters/tookaki.webp",
     description: `身長：215cm`,
 
     profile: [
