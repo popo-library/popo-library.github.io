@@ -117,6 +117,44 @@ thick cross-shaped scar on under cheek, thin eyebrows, fine upper eyelashes, no 
     outfitPrompt: `industrial work jumpsuit, jumpsuit worn halfway down, upper half of jumpsuit tied around waist, fitted sleeveless tank top, military combat boots`,
     negativePrompt: ``,
   },
+{
+    id: "valentine",
+    collection: "uchiyoso",
+    name: "ヴァレンタイン",
+    image: "/images/characters/valentine.webp",
+    description: `身長：194cm`,
+
+    profile: [
+      { label: "NAME", value: "ヴァレンタイン" },
+      { label: "AGE", value: "347" },
+      { label: "GENDER", value: "男" },
+      { label: "SPECIES", value: "吸血鬼" },
+    ],
+
+    prompt: `boy, adult male, very tall male, large muscular build, broad shoulders, thick arms, narrow waist, pale porcelain skin,
+
+1.5::exceptionally full rounded pectorals, soft-looking voluminous pectorals, naturally rounded pectoral muscles::,
+
+refined handsome face, subtly masculine facial features, delicate yet masculine face, moderately defined jawline, subtle angular facial structure, straight nose bridge, thin eyebrows,
+
+1.5::jet-black hair, medium-length layered hair, swept-back front hair, loose wavy strands, short low ponytail, exposed forehead::,
+
+1.5::horizontal postoperative scar across forehead, healed surgical incision with evenly spaced stitch scars, railroad track scar, removed sutures::,
+
+narrow half-lidded eyes, long eyelashes, subtle dark circles,
+
+1.8::heterochromia, character's own left eye with white iris and small red pupil, character's own right eye with crimson red iris and small black pupil::,
+
+faint vampire fangs, composed expression,
+
+small silver crucifix necklace,`,
+    outfitPrompt: `1.5::silver ceremonial handgun, engraved religious scriptures, crucifix engraving, silver ammunition::,
+black clerical shirt, white clerical collar, fitted black buttoned waistcoat, slightly taut fabric across chest, subtle fabric tension,
+
+long open black tailored overcoat, black slacks, leather gloves, polished leather boots,  leather shoulder holster,`,
+    negativePrompt: `1.8::reversed heterochromia, swapped eye colors, red left iris, white right iris, black left pupil, red right pupil::, identical eye colors, mismatched pupil colors,`,
+},
+
                    {
     id: "kohaku",
     collection: "pet-tail",
