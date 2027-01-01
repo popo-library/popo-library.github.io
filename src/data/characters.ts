@@ -173,37 +173,6 @@ soft bronze skin, refined beautiful face, narrow sapphire blue eyes, long eyelas
     negativePrompt: ``,
 },
 
-         {
-    id: "chessy",
-    name: "チェシー",
-    image: "/images/characters/chessy.webp",
-    description: `身長：170cm
-ストリートスケーター`,
-
-    profile: [
-      { label: "NAME", value: "チェシー" },
-      { label: "AGE", value: "21" },
-      { label: "GENDER", value: "男" },
-      { label: "SPECIES", value: "黒猫" },
-    ],
-
-    prompt: `boy, teenage boy, black cat boy, kemonomimi, youthful boyish features, petite frame, slender build, youthful proportions,
-
-fair skin, slightly pointed canine teeth,
-
-1.4::jet-black hair, short messy layered wolf cut, choppy asymmetrical bangs, slightly spiky hair ends, fluffy crown, short nape::, emerald green inner hair streaks,
-
-1.4::bright emerald green eyes, feline slit pupils, slightly upturned eyes, mischievous eyes::, thick eyelashes, playful smug grin,
-
-1.5::fluffy black cat ears, long slender black cat tail::, silver ear piercings on cat ears,
-
-black choker, safety pin accessories, mismatched pins, green graffiti patches,
-
--2::adult-looking face, muscular physique, facial hair, animal muzzle, furry, full-body fur, extra ears::,`,
-    outfitPrompt: `oversized black cropped bomber jacket, neon green contrast stitching, black and white striped long-sleeved shirt, loose charcoal cargo pants, dangling silver chains, checkerboard belt, fingerless gloves, chunky black platform sneakers, street punk fashion, alternative streetwear, black and acid green color scheme, rebellious adolescent charm, mischievous black cat aesthetic,`,
-    negativePrompt: ``,
-},
-
        {
     id: "chessy",
     name: "チェシー",
