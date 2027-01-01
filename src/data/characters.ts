@@ -117,6 +117,100 @@ thick cross-shaped scar on under cheek, thin eyebrows, fine upper eyelashes, no 
     outfitPrompt: `industrial work jumpsuit, jumpsuit worn halfway down, upper half of jumpsuit tied around waist, fitted sleeveless tank top, military combat boots`,
     negativePrompt: ``,
   },
+                 {
+    id: "ramu",
+    collection: "serval-gals",
+    name: "夏目 らむ",
+    furigana: "なつめ      らむ",
+    image: "/images/characters/ramu.webp",
+    description: `身長：163cm`,
+
+    profile: [
+      { label: "NAME", value: "夏目 らむ" },
+      { label: "AGE", value: "17" },
+      { label: "GENDER", value: "女" },
+      { label: "SPECIES", value: "サーバル獣人" },
+    ],
+
+    prompt: `girl, teenage girl, serval kemonomimi, kuro gyaru, tall for her age, slender build, long limbs, long legs, small face, deeply tanned golden brown skin,
+
+1.6::enormous upright serval ears, exceptionally tall and broad feline ears, rounded ear tips, golden tawny fur, black ear markings, prominent white spots on black ear backs, fluffy ivory inner ear fur::, no human ears,
+
+1.5::honey blonde hair, voluminous long wavy hair, dark brown roots, thick layered hair, side-swept bangs, heavily curled hair ends, scattered black leopard print hair streaks::,
+
+1.4::large golden amber eyes, slightly upturned eyes, vertical slit pupils, thick dramatic upper and lower eyelashes, pronounced gyaru eye makeup, black winged eyeliner, white lower waterline, glossy peach lips::, small visible fangs, cheerful mischievous grin,
+
+1.4::small black serval spots on cheeks, shoulders and forearms, symmetrical black tear markings beneath eyes::,
+
+1.5::medium-length serval tail, golden tawny fur, bold black rings, black tail tip::,`,
+    outfitPrompt: `oversized cream school cardigan, white collared shirt, loosely tied burgundy ribbon, brown plaid pleated skirt, white loose socks, brown platform loafers, gold hoop earrings, colorful beaded bracelets, decorated nails, 
+
+leopard print school bag, numerous plush keychains,`,
+    negativePrompt: ``,
+},
+                 {
+    id: "miru",
+    collection: "serval-gals",
+    name: "桃瀬 みる",
+    furigana: "ももせ      みる",
+    image: "/images/characters/miru.webp",
+    description: `身長：159cm`,
+
+    profile: [
+      { label: "NAME", value: "桃瀬 みる" },
+      { label: "AGE", value: "17" },
+      { label: "GENDER", value: "女" },
+      { label: "SPECIES", value: "サーバル獣人" },
+    ],
+
+    prompt: `girl, teenage girl, serval kemonomimi, shiro gyaru, slender build, long legs, small rounded face, warm light beige skin,
+
+1.6::oversized tall serval ears, broad upright feline ears with rounded tips, pale sandy beige fur, dark brown spotted markings, black ear backs with white patches, thick fluffy white inner fur::, no human ears,
+
+1.5::milk tea beige hair, waist-length fluffy layered hair, voluminous loose curls, thick straight bangs, long curled sidelocks, platinum blonde face-framing highlights::,
+
+1.5::large droopy eyes, pale caramel irises, vertical slit pupils, exceptionally long separated eyelashes, thick lower lashes, exaggerated aegyo-sal, soft brown gyaru eyeliner, champagne glitter eyeshadow::, glossy pink lips, subtle blush, sleepy smile, tiny fang,
+
+1.3::dark brown serval spots across cheeks and outer forearms::,
+
+1.5::fluffy sandy beige serval tail, dark brown rings, black rounded tail tip::,`,
+    outfitPrompt: `oversized dusty pink cardigan, white sailor blouse, gray plaid pleated skirt, white loose socks, brown loafers, pink ribbon hair clips, pearl accessories, heart-shaped earrings, 
+
+decorated flip phone, fluffy school bag charms,`,
+    negativePrompt: ``,
+},
+                 {
+    id: "rin",
+    collection: "serval-gals",
+    name: "灰原 りん",
+    furigana: "はいばら      りん",
+    image: "/images/characters/rin.webp",
+    description: `身長：159cm`,
+
+    profile: [
+      { label: "NAME", value: "灰原 りん" },
+      { label: "AGE", value: "17" },
+      { label: "GENDER", value: "女" },
+      { label: "SPECIES", value: "サーバル獣人" },
+    ],
+
+    prompt: `girl, teenage girl, serval kemonomimi, cool gyaru, tall slender physique, long limbs, exceptionally long legs, small oval face, muted tan skin,
+
+1.6::huge upright serval ears, elongated broad feline ears, softly rounded tips, silver beige fur, irregular black spots, black ear backs with white oval patches, thick white inner ear fluff::, no human ears,
+
+1.5::ash gray hair, dark charcoal roots, voluminous medium-length wolf cut, heavily layered fluffy hair, thick eyebrow-length bangs, long face-framing locks, black leopard print highlights, outward curled ends::,
+
+1.5::large half-lidded droopy eyes, pale icy blue irises, narrow slit pupils, thick long upper and lower eyelashes, sharp black eyeliner, silver glitter eyeshadow, prominent aegyo-sal::, thin eyebrows, glossy nude pink lips, slightly visible fang, languid expression,
+
+1.4::small black serval spots beneath eyes and along forearms::,
+
+1.5::silver beige serval tail, black rings, black tail tip::,`,
+    outfitPrompt: `oversized charcoal school cardigan, white dress shirt, loosely knotted striped necktie, gray plaid pleated skirt, black leg warmers, platform loafers, silver hoop earrings, rhinestone hair clips, silver chain necklace, 
+
+leopard print shoulder bag, fluffy keychains,`,
+    negativePrompt: ``,
+},
+
                {
     id: "akaoni",
     collection: "oni",
