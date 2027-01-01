@@ -117,6 +117,159 @@ thick cross-shaped scar on under cheek, thin eyebrows, fine upper eyelashes, no 
     outfitPrompt: `industrial work jumpsuit, jumpsuit worn halfway down, upper half of jumpsuit tied around waist, fitted sleeveless tank top, military combat boots`,
     negativePrompt: ``,
   },
+             {
+    id: "wild",
+    collection: "uchiyoso",
+    name: "ワイルド",
+    image: "/images/characters/wild.webp",
+    description: `身長：198cm
+ギャンブラー`,
+
+    profile: [
+      { label: "NAME", value: "ワイルド" },
+      { label: "AGE", value: "不明" },
+      { label: "GENDER", value: "男" },
+      { label: "SPECIES", value: "異種族" },
+    ],
+
+    prompt: `boy, adult male, wildcard entity, eldritch humanoid cat beastman, living darkness,
+
+2.0::pure pitch-black body, absolute black skin, light-absorbing featureless face, entirely black hair, black cat ears, long black feline tail, seamless shadow-like anatomy::,
+
+very tall male, muscular build, exceptionally broad shoulders, elongated fingers,
+
+1.7::glowing white slit eyes, exaggerated crescent-shaped mouth, luminous white triangular shark teeth, impossible wide grin::,
+
+slicked-back black hair, unpredictable manic expression,`,
+    outfitPrompt: `asymmetrical monochrome pinstriped suit, oversized black fur collar, white necktie, silver playing card ornaments, mismatched gloves, spade and club motifs,`,
+    negativePrompt: ``,
+},
+
+           {
+    id: "seraphis",
+    collection: "uchiyoso",
+    name: "セラフィス",
+    image: "/images/characters/seraphis.webp",
+    description: `身長：178cm
+生命と再生の女神`,
+
+    profile: [
+      { label: "NAME", value: "セラフィス" },
+      { label: "AGE", value: "不明" },
+      { label: "GENDER", value: "女" },
+      { label: "SPECIES", value: "神族" },
+    ],
+
+    prompt: `girl, adult woman, Egyptian goddess of magic, ancient celestial sorceress,
+
+1.4::tall graceful feminine figure, naturally full breasts, slender waist, elegant long limbs::,
+
+soft bronze skin, refined beautiful face, narrow sapphire blue eyes, long eyelashes, serene expression,
+
+1.5::extremely long midnight blue hair, flowing silky hair reaching calves, center-parted bangs, symmetrical golden hair ornaments::,
+
+1.6::single pair of enormous divine feathered wings, ivory feathers, lapis blue and golden feather accents::,`,
+    outfitPrompt: `1.5::ancient Egyptian magical priestess attire, ornate golden throne-shaped crown, white pleated linen dress, golden broad collar, translucent ivory cape, sapphire gemstones, golden waist chains::,`,
+    negativePrompt: ``,
+},
+
+         {
+    id: "chessy",
+    name: "チェシー",
+    image: "/images/characters/chessy.webp",
+    description: `身長：170cm
+ストリートスケーター`,
+
+    profile: [
+      { label: "NAME", value: "チェシー" },
+      { label: "AGE", value: "21" },
+      { label: "GENDER", value: "男" },
+      { label: "SPECIES", value: "黒猫" },
+    ],
+
+    prompt: `boy, teenage boy, black cat boy, kemonomimi, youthful boyish features, petite frame, slender build, youthful proportions,
+
+fair skin, slightly pointed canine teeth,
+
+1.4::jet-black hair, short messy layered wolf cut, choppy asymmetrical bangs, slightly spiky hair ends, fluffy crown, short nape::, emerald green inner hair streaks,
+
+1.4::bright emerald green eyes, feline slit pupils, slightly upturned eyes, mischievous eyes::, thick eyelashes, playful smug grin,
+
+1.5::fluffy black cat ears, long slender black cat tail::, silver ear piercings on cat ears,
+
+black choker, safety pin accessories, mismatched pins, green graffiti patches,
+
+-2::adult-looking face, muscular physique, facial hair, animal muzzle, furry, full-body fur, extra ears::,`,
+    outfitPrompt: `oversized black cropped bomber jacket, neon green contrast stitching, black and white striped long-sleeved shirt, loose charcoal cargo pants, dangling silver chains, checkerboard belt, fingerless gloves, chunky black platform sneakers, street punk fashion, alternative streetwear, black and acid green color scheme, rebellious adolescent charm, mischievous black cat aesthetic,`,
+    negativePrompt: ``,
+},
+
+       {
+    id: "chessy",
+    name: "チェシー",
+    image: "/images/characters/chessy.webp",
+    description: `身長：170cm
+ストリートスケーター`,
+
+    profile: [
+      { label: "NAME", value: "チェシー" },
+      { label: "AGE", value: "21" },
+      { label: "GENDER", value: "男" },
+      { label: "SPECIES", value: "黒猫" },
+    ],
+
+    prompt: `boy, teenage boy, black cat boy, kemonomimi, youthful boyish features, petite frame, slender build, youthful proportions,
+
+fair skin, slightly pointed canine teeth,
+
+1.4::jet-black hair, short messy layered wolf cut, choppy asymmetrical bangs, slightly spiky hair ends, fluffy crown, short nape::, emerald green inner hair streaks,
+
+1.4::bright emerald green eyes, feline slit pupils, slightly upturned eyes, mischievous eyes::, thick eyelashes, playful smug grin,
+
+1.5::fluffy black cat ears, long slender black cat tail::, silver ear piercings on cat ears,
+
+black choker, safety pin accessories, mismatched pins, green graffiti patches,
+
+-2::adult-looking face, muscular physique, facial hair, animal muzzle, furry, full-body fur, extra ears::,`,
+    outfitPrompt: `oversized black cropped bomber jacket, neon green contrast stitching, black and white striped long-sleeved shirt, loose charcoal cargo pants, dangling silver chains, checkerboard belt, fingerless gloves, chunky black platform sneakers, street punk fashion, alternative streetwear, black and acid green color scheme, rebellious adolescent charm, mischievous black cat aesthetic,`,
+    negativePrompt: ``,
+},
+
+     {
+    id: "thaldes",
+    name: "タルデス",
+    image: "/images/characters/thaldes.webp",
+    description: `身長：480cm
+深海の冥王`,
+
+    profile: [
+      { label: "NAME", value: "タルデス" },
+      { label: "AGE", value: "不明" },
+      { label: "GENDER", value: "男" },
+      { label: "SPECIES", value: "神" },
+    ],
+
+    prompt: `boy, adult male, deep sea merman, guardian of submerged bones,
+
+1.5::massive muscular upper body, exceptionally broad shoulders, thick arms, full rounded pectorals, narrow waist::,
+
+dark iridescent navy-blue skin, subtle opalescent scales, bioluminescent cyan markings across body,
+
+1.5::extremely long pearl-white hair, flowing weightless hair, pale seafoam gradient tips::,
+
+luminous pale cyan eyes, black sclera, fin-shaped ears, elegant masculine face,
+
+1.5::long powerful mermaid tail, midnight-blue scales, translucent ragged ivory fins, bioluminescent patterns::,
+
+antique silver chains, pearl ornaments, white coral shoulder jewelry, seashell accessories,
+
+1.7::spectral skeletal seabird resting on his shoulder, translucent ivory bird bones, exposed rib cage, glowing cyan eye sockets, delicate aquatic spirit flames surrounding skeleton::,
+
+floating underwater particles, abyssal ocean fantasy aesthetic`,
+    outfitPrompt: ``,
+    negativePrompt: ``,
+},
+
    {
     id: "violetta",
     name: "ヴィオレッタ",
