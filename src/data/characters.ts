@@ -117,11 +117,101 @@ thick cross-shaped scar on under cheek, thin eyebrows, fine upper eyelashes, no 
     outfitPrompt: `industrial work jumpsuit, jumpsuit worn halfway down, upper half of jumpsuit tied around waist, fitted sleeveless tank top, military combat boots`,
     negativePrompt: ``,
   },
+   {
+    id: "violetta",
+    name: "ヴィオレッタ",
+    image: "/images/characters/violetta.webp",
+    description: `身長：174cm
+未亡人の伯爵夫人`,
+
+    profile: [
+      { label: "NAME", value: "ヴィオレッタ" },
+      { label: "AGE", value: "37" },
+      { label: "GENDER", value: "女" },
+      { label: "SPECIES", value: "人間" },
+    ],
+
+    prompt: `girl, adult woman, mature feminine beauty, doll-like woman,
+
+1.4::voluptuous body, enormous breasts, soft full bust, narrow waist, rounded wide hips, plump thighs, soft feminine curves::,
+
+porcelain white skin, delicate rounded face, small refined nose, pale pink lips, faint rosy cheeks,
+
+1.3::silvery ash white hair, extremely long thick straight hair, blunt bangs, long hime cut sidelocks, softly inward-curled ends::,
+
+1.4::large downturned eyes, heavily half-closed eyelids, narrow eye opening, pale dusty pink irises, tiny pupils, matte eyes, exceptionally long thick eyelashes, dense lower eyelashes::,
+
+thin pale eyebrows, soft pink eyeshadow, subtle dark circles,
+
+gentle vacant smile, eerily calm expression, sleepy gaze, unnatural composure, emotionless eyes,`,
+    outfitPrompt: `high-neck ivory lace blouse, fitted black corset vest, long charcoal skirt, pearl necklace, antique silver brooch,`,
+    negativePrompt: ``,
+},
+
+ {
+    id: "isaiah",
+    name: "イザヤ",
+    image: "/images/characters/isaiah.webp",
+    description: `身長：194cm
+神父・修道院副院長（アナベルの信奉者）`,
+
+    profile: [
+      { label: "NAME", value: "イザヤ" },
+      { label: "AGE", value: "36" },
+      { label: "GENDER", value: "男" },
+      { label: "SPECIES", value: "人間" },
+    ],
+
+    prompt: `boy, adult male, mature bishounen, refined masculine beauty, exceptionally tall stature,
+
+1.4::massive muscular physique, extremely broad shoulders, thick muscular chest, powerful arms, large hands, narrow waist::,
+
+porcelain pale skin, elegant angular face, delicate straight nose, refined lips, prominent cheekbones,
+
+1.3::deep plum purple hair, long thick hair reaching shoulders, loosely swept-back hair, soft irregular waves, long face-framing strands::,
+
+1.4::pale silver eyes, extremely light irises, narrow almond-shaped eyes, small pupils, long dark eyelashes, thin eyebrows::,
+
+gentle closed-mouth smile, serene expression, unnervingly affectionate gaze, subtle fanatical undertone,`,
+    outfitPrompt: `black clerical shirt, white clerical collar, long fitted black cassock, layered dark fabric, antique silver religious pendant, black leather gloves, ornate silver rings,`,
+    negativePrompt: ``,
+},
+
+                 {
+    id: "annabelle",
+    name: "アナベル",
+    image: "/images/characters/annabelle.webp",
+    description: `身長：173cm
+修道院長（白の教祖）`,
+
+    profile: [
+      { label: "NAME", value: "アナベル" },
+      { label: "AGE", value: "33" },
+      { label: "GENDER", value: "女" },
+      { label: "SPECIES", value: "人間" },
+    ],
+
+    prompt: `girl, adult woman, mature beautiful woman, graceful feminine appearance,
+
+1.4::full voluptuous figure, enormous breasts, soft curvaceous body, narrow waist, wide hips, thick thighs::,
+
+fair warm ivory skin, soft oval face, rounded cheeks, delicate facial features, pale peach lips,
+
+1.3::milk tea beige hair, long thick softly wavy hair, loose low bun, long flowing face-framing strands, loosely parted bangs::,
+
+1.4::large downturned eyes, heavy upper eyelids, half-lidded eyes, muted gray-blue irises, long dense upper eyelashes, abundant lower eyelashes::,
+
+delicate thin eyebrows, soft peach eyeshadow, subtle under-eye blush,
+
+benevolent smile, serene expression, gentle sleepy gaze, unsettlingly affectionate expression, subtle fanatical undertone,`,
+    outfitPrompt: `long black high-neck dress, fitted bodice, white lace collar, flowing sleeves, antique silver pendant, delicate rosary accessories,`,
+    negativePrompt: ``,
+},
                {
     id: "aldric",
+    collection: "uchiyoso",
     name: "アルドリック",
     image: "/images/characters/aldric.webp",
-    category: "【ペアあり】",
     description: `身長：198cm
 王国軍騎士団長`,
 
@@ -181,6 +271,7 @@ large round ruby red eyes, long white eyelashes, tiny fang, curious expression,`
                {
     id: "morgana",
     name: "モルガナ",
+    collection: "uchiyoso",
     image: "/images/characters/morgana.webp",
     description: `身長：178cm
 黒い月の魔女`,
@@ -211,9 +302,9 @@ dark plum lipstick, faint mocking smile,
 
              {
     id: "lunaire",
+    collection: "uchiyoso",
     name: "リュネール",
     image: "/images/characters/lunaire.webp",
-    category: "【ペアあり】",
     description: `身長：183cm
 月光から生まれた精霊`,
 
@@ -239,9 +330,9 @@ slightly parted lips, sleepy melancholic expression, distant dreamy gaze,`,
 
            {
     id: "lysian",
+    collection: "uchiyoso",
     name: "リシアン",
     image: "/images/characters/lysian.webp",
-    category: "【ペアあり】",
     description: `身長：189cm`,
 
     profile: [
@@ -314,9 +405,9 @@ romantic gothic lolita fashion, dusty pink and charcoal black palette,`,
 
        {
     id: "aurelia",
+    collection: "uchiyoso",
     name: "アウレリア",
     image: "/images/characters/aurelia.webp",
-    category: "【ペアあり】",
     description: `身長：176cm
 白骨聖女`,
 
@@ -342,6 +433,7 @@ pale golden eyes, white eyelashes, drooping eyes, serene expression, glossy nude
 
      {
     id: "yuri",
+    collection: "uchiyoso",
     name: "ユリ",
     image: "/images/characters/yuri.webp",
     description: `身長：181cm`,
@@ -373,9 +465,9 @@ short curled black feathers along the nape, fine black plumage along the outer s
 
    {
     id: "weiss",
+    collection: "uchiyoso",
     name: "ヴァイス",
     image: "/images/characters/weiss.webp",
-    category: "【ペアあり】",
     description: `身長：189cm`,
 
     profile: [
@@ -404,9 +496,9 @@ expressionless face, vacant gaze, emotionless demeanor, eerie stillness,`,
 
  {
     id: "rose",
+    collection: "uchiyoso",
     name: "ローズ",
     image: "/images/characters/rose.webp",
-    category: "【ペアあり】",
     description: `身長：173cm`,
 
     profile: [
@@ -438,9 +530,9 @@ sinister elegance, sophisticated charm, unreadable intentions, ominous feminine 
   
           {
     id: "knox",
+    collection: "uchiyoso",
     name: "ノックス",
     image: "/images/characters/knox.webp",
-    category: "【ペアあり】",
     description: `身長：185cm`,
 
     profile: [
@@ -500,9 +592,9 @@ hardcore underground punk fashion, striking masculine beauty,`,
 
       {
     id: "zeno",
+    collection: "uchiyoso",
     name: "ゼノ",
     image: "/images/characters/zeno.webp",
-    category: "【ペアあり】",
     description: `身長：177cm`,
 
     profile: [
@@ -540,9 +632,9 @@ baggy black cargo pants, dark red contrast stitching, asymmetric utility straps,
 },
       {
     id: "vincent",
+    collection: "uchiyoso",
     name: "ヴィンセント",
     image: "/images/characters/vincent.webp",
-    category: "【ペアあり】",
     description: `身長：189cm`,
 
     profile: [
@@ -570,6 +662,7 @@ silver wristwatch, silver cufflinks, elegant businessman`,
 },
       {
     id: "fizz",
+    collection: "uchiyoso",
     name: "フィズ",
     image: "/images/characters/fizz.webp",
     description: `身長：173cm`,
@@ -642,9 +735,9 @@ whimsical vintage toy aesthetic, pastel colors, handmade textile texture,`,
 },
       {
     id: "patch",
+    collection: "uchiyoso",
     name: "パッチ",
     image: "/images/characters/patch.webp",
-    category: "【ペアあり】",
     description: `身長：181cm`,
 
     profile: [
@@ -674,9 +767,9 @@ antique handmade toy aesthetic, muted earthy colors, detailed textile texture,`,
 },
       {
     id: "raven",
+    collection: "uchiyoso",
     name: "レイヴン",
     image: "/images/characters/raven.webp",
-    category: "【ペアあり】",
     description: "身長：193cm\n傭兵",
 
     profile: [
@@ -742,9 +835,9 @@ pale lime green hair, translucent mint green hair tips, glossy jelly-like hair, 
 },
     {
     id: "rubel",
+    collection: "uchiyoso",
     name: "ルベル",
     image: "/images/characters/rubel.webp",
-    category: "【ペアあり】",
     description: `身長：197cm`,
 
     profile: [
@@ -803,6 +896,7 @@ large round eyes, 1.5::opalescent eyes, pastel cyan outer iris, lavender inner i
 },
 {
     id: "paul",
+    collection: "uchiyoso",
     name: "パウル・フォン・ラーベン",
     image: "/images/characters/paul.webp",
     description: `身長：189cm`,
@@ -927,9 +1021,9 @@ white moth wings, delicate feathery wings, pale cream color palette,`,
 
 {
     id: "aron",
+    collection: "uchiyoso",
     name: "アロン",
     image: "/images/characters/aron.webp",
-    category: "【ペアあり】",
     description: `身長：301cm
     住処：神秘の森`,
 
@@ -1013,9 +1107,9 @@ delicate, uncanny, elegant, melancholic, dark fairytale atmosphere,`,
 },
 {
     id: "onett",
+    collection: "uchiyoso",
     name: "オネット",
     image: "/images/characters/onett.webp",
-    category: "【ペアあり】",
     description: `人間身長：181cm
     人形身長：21cm`,
 
@@ -1204,7 +1298,7 @@ large futuristic mechanical backpack, back-mounted electronic apparatus, white a
 
 1.7::cybernetic mechanical legs, full robotic legs::, biomechanical lower body, exposed mechanical leg structures, robotic thighs, mechanical hip joints, articulated knee joints, silver titanium leg frames, layered metallic armor plates, intricate mechanical leg components, exposed pistons, mechanical joints, segmented metal plating, 1.7::robotic legs extending from the feet to the middle of the thighs, visible upper thigh transition::, white silver and pale lavender metallic surfaces, glossy titanium finish,`,
     outfitPrompt: ``,
-    negativePrompt: ``,
+    negativePrompt: `black hair, bob hair, ordinary long hair, colored hair, short ponytail, ordinary twin tails, tied hair, hair buns, loose back hair, messy back hair, short cable tails, ordinary hair extensions, animal ears, animal tail, eyelashes, thick eyelashes, winged eyeliner, upturned eyes, downturned eyes, ordinary pupils, dark eyes, human skeleton, ivory bones, exposed flesh, bloody anatomy, gore, full body armor, bulky armor, muscular body, oversized breasts, excessive curves, excessive cyber tattoos, dense circuit patterns, excessive glowing lines, ordinary necklace, ordinary choker, human legs, normal feet, missing mechanical joints, incomplete robotic legs, detached mechanical parts, asymmetrical mechanical attachments, duplicated limbs, extra arms, extra legs,`,
 },
 {
     id: "aurora",
@@ -1352,10 +1446,10 @@ Face: 1.3::large round puppy eyes, strongly downturned outer eye corners::, roun
 },
 {
     id: "dk",
+    collection: "uchiyoso",
     name: "蓮司",
     furigana: "れんじ",
     image: "/images/characters/dk.webp",
-    category: "【ペアあり】",
     description: `身長：190cm`,
 
     profile: [
@@ -1420,6 +1514,7 @@ soft skin shading, refined anime lineart, soft cel shading, pearlescent highligh
 },
 {
     id: "ks",
+    collection: "uchiyoso",
     name: "竜司",
     furigana: "りゅうじ",
     image: "/images/characters/ks.webp",
@@ -1453,6 +1548,7 @@ micro-sized tongue piercing, very small stud proportional to the tongue,`,
 },
 {
     id: "mint",
+    collection: "uchiyoso",
     name: "ミント",
     image: "/images/characters/mint.webp",
     category: "",
@@ -1564,9 +1660,9 @@ elegant pointed high heels, dark muted plum shoes, jade-green ankle straps, smal
 },
 {
     id: "rak",
+    collection: "uchiyoso",
     name: "ラク",
     image: "/images/characters/rak.webp",
-    category: "【ペアあり】",
     description: `身長：189cm`,
 
     profile: [
@@ -1598,10 +1694,10 @@ thick black leather dog collar, metallic buckle, heavy metal chain attached to t
 },
 {
     id: "kb",
+    collection: "uchiyoso",
     name: "金蛇",
     furigana: "きんじゃ",
     image: "/images/characters/kb.webp",
-    category: "【ペアあり】",
     description: `身長：178cm`,
 
     profile: [
@@ -1637,10 +1733,10 @@ multiple ear piercings, multiple black metal earrings, multiple silver ear cuffs
 },
 {
     id: "siro",
+    collection: "uchiyoso",
     name: "白",
     furigana: "しろ",
     image: "/images/characters/siro.webp",
-    category: "【ペアあり】",
     description: `身長：162cm`,
 
     profile: [
@@ -1666,9 +1762,9 @@ long black cow tail, black tuft at tail tip,`,
 },
 {
     id: "ian",
+    collection: "uchiyoso",
     name: "イアン",
     image: "/images/characters/ian.webp",
-    category: "【ペアあり】",
     description: `身長：188cm
 牧場の管理人`,
 
@@ -1697,10 +1793,10 @@ soft fluffy white floppy dog ears with folded tips, multiple silver ear piercing
 },
 {
     id: "kw",
+    collection: "uchiyoso",
     name: "熊雄",
     furigana: "くまお",
     image: "/images/characters/kw.webp",
-    category: "【ペアあり】",
     description: `身長：193cm
 元軍人、殺し屋`,
 

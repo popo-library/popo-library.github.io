@@ -1,9 +1,11 @@
 ---
 import type { characters as CharacterData } from '../data/characters';
-interface Props { characters: typeof CharacterData }
-const { characters } = Astro.props;
+import type { CollectionId } from '../data/collections';
+import { collectionStorageKey } from '../data/collections';
+interface Props { characters: typeof CharacterData; collectionId: CollectionId }
+const { characters, collectionId } = Astro.props;
 ---
-<div class="character-carousel" tabindex="0" aria-label="Character archive">
+<div class="character-carousel" tabindex="0" aria-label="Character archive" data-storage-key={collectionStorageKey(collectionId)}>
   <div class="shelf-stage">
     <div class="shelf-line"></div>
     {characters.map((c,i) => (
@@ -37,7 +39,7 @@ function init(){
   const name=root.querySelector<HTMLElement>('.current-name')!;
   const counter=root.querySelector<HTMLElement>('.counter')!;
   const controller=new AbortController(); const signal=controller.signal;
-  const storageKey='popo:archive:last-character';
+  const storageKey=root.dataset.storageKey ?? 'popo:archive:last-character';
   let savedId:string|null=null;
   try { savedId=sessionStorage.getItem(storageKey); } catch {}
   const initial=Math.max(0,books.findIndex(book=>book.dataset.characterId===savedId));
@@ -105,6 +107,19 @@ function init(){
   },{capture:true,signal});
   stage.addEventListener('wheel',e=>{const d=Math.sign(e.deltaX||e.deltaY);if(!d)return;e.preventDefault();const t=performance.now();if(t-wheelAt>160){wheelAt=t;go(Math.round(target)+d);}},{passive:false,signal});
   root.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();go(Math.round(target)+(e.key==='ArrowRight'?1:-1));}},{signal});
+  window.addEventListener('pageshow',event=>{
+    if(!event.persisted)return;
+    clearTimeout(openTimer);
+    opening=false;
+    root.classList.remove('is-opening');
+    books.forEach(book=>book.classList.remove('is-opening'));
+    let restoredId:string|null=null;
+    try { restoredId=sessionStorage.getItem(storageKey); } catch {}
+    const restoredIndex=books.findIndex(book=>book.dataset.characterId===restoredId);
+    if(restoredIndex>=0){pos=restoredIndex;target=restoredIndex;}
+    cancelAnimationFrame(frame);frame=0;last=0;
+    resize();
+  },{signal});
   dispose=()=>{controller.abort();observer.disconnect();cancelAnimationFrame(frame);clearTimeout(openTimer);};
 }
 document.addEventListener('astro:page-load',init);

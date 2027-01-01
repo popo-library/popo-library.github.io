@@ -1,6 +1,6 @@
-
 ---
 import { characters } from "../../data/characters";
+import { getCollectionId, collectionHref, collectionStorageKey } from "../../data/collections";
 import { ClientRouter } from "astro:transitions";
 import AudioPlayer from "../../components/AudioPlayer.astro";
 
@@ -12,6 +12,8 @@ export function getStaticPaths() {
 }
 
 const { character } = Astro.props;
+const collectionId = getCollectionId(character);
+const backHref = collectionHref(collectionId);
 ---
 
 <!doctype html>
@@ -24,10 +26,10 @@ const { character } = Astro.props;
   </head>
 
   <body>
-    <main class="archive">
+    <main class="archive" data-character-record={character.id} data-storage-key={collectionStorageKey(collectionId)}>
 
       <nav class="top-nav">
-        <a href="/archive/" class="back-link">← BACK TO ARCHIVE</a>
+        <a href={backHref} class="back-link">← BACK TO ARCHIVE</a>
         <span>CHARACTER RECORD · {character.number}</span>
       </nav>
 
@@ -114,11 +116,21 @@ const { character } = Astro.props;
 
       <footer>
         <span>THE PRIVATE ARCHIVE</span>
-        <a href="/archive/">RETURN TO COLLECTION ↑</a>
+        <a href={backHref}>RETURN TO COLLECTION ↑</a>
       </footer>
 
     </main>
 <script>
+  function rememberViewedCharacter() {
+    const record = document.querySelector<HTMLElement>("[data-character-record][data-storage-key]");
+    if (!record?.dataset.characterRecord || !record.dataset.storageKey) return;
+    try {
+      sessionStorage.setItem(record.dataset.storageKey, record.dataset.characterRecord);
+    } catch {}
+  }
+  document.addEventListener("astro:page-load", rememberViewedCharacter);
+  window.addEventListener("pageshow", rememberViewedCharacter);
+
   document.addEventListener("click", async (event) => {
     if (!(event.target instanceof Element)) return;
 
