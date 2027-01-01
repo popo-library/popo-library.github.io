@@ -119,7 +119,6 @@ thick cross-shaped scar on under cheek, thin eyebrows, fine upper eyelashes, no 
   },
              {
     id: "wild",
-    collection: "uchiyoso",
     name: "ワイルド",
     image: "/images/characters/wild.webp",
     description: `身長：198cm
