@@ -117,8 +117,180 @@ thick cross-shaped scar on under cheek, thin eyebrows, fine upper eyelashes, no 
     outfitPrompt: `industrial work jumpsuit, jumpsuit worn halfway down, upper half of jumpsuit tied around waist, fitted sleeveless tank top, military combat boots`,
     negativePrompt: ``,
   },
+               {
+    id: "akaoni",
+    collection: "oni",
+    name: "赤鬼",
+    image: "/images/characters/akaoni.webp",
+    description: `身長：235cm`,
+
+    profile: [
+      { label: "NAME", value: "赤鬼" },
+      { label: "AGE", value: "不明" },
+      { label: "GENDER", value: "女" },
+      { label: "SPECIES", value: "鬼" },
+    ],
+
+    prompt: `girl, adult woman, mature oni woman, gorgeous demoness, tall female,
+
+1.3::huge breasts, naturally full breasts::, 1.4::voluptuous hourglass figure, slender waist, flat stomach, wide hips, shapely thick thighs, long legs, slender arms, toned feminine physique::,
+
+1.4::deep crimson skin, dark red skin, two large ivory oni horns curving upward, pointed ears::,
+
+1.4::jet-black hair, extremely long thick hair, loose messy waves, heavy parted bangs, long sidelocks::,
+
+narrow droopy eyes, golden irises, slit pupils, thick long eyelashes, thin eyebrows, dark red lips, sharp fangs, languid smile,
+
+1.7::enormous monstrous hands, disproportionately large clawed hands, thick elongated fingers, oversized palms, black gradient wrists, long black talons::,
+
+1.5::minimalist ritual outfit, overlapping ivory ofuda covering breasts, red sacred inscriptions, thin crimson ropes connecting the talismans, tightly wrapped waist cords, short black loincloth, gold ornamental rings::,
+
+1.4::skindentation, tight cords pressing into skin, subtle flesh compression around straps::,
+
+red tassels, golden earrings, broken sealing chains, ancient japanese supernatural aesthetic,`,
+    outfitPrompt: ``,
+    negativePrompt: ``,
+},
+               {
+    id: "aooni",
+    collection: "oni",
+    name: "青鬼",
+    image: "/images/characters/aooni.webp",
+    description: `身長：240cm`,
+
+    profile: [
+      { label: "NAME", value: "青鬼" },
+      { label: "AGE", value: "不明" },
+      { label: "GENDER", value: "女" },
+      { label: "SPECIES", value: "鬼" },
+    ],
+
+    prompt: `girl, adult woman, beautiful blue oni woman, tall female,
+
+1.3::huge breasts, naturally full breasts::, 1.4::athletic hourglass figure, narrow waist, flat toned stomach, wide hips, shapely muscular thighs, long legs, slender toned arms, curvaceous feminine physique::,
+
+1.5::muted cobalt blue skin, pale blue gradient skin, two thick dark navy horns, ridged horns, large pointed ears::,
+
+1.4::silver-blue hair, fluffy medium-length wolf cut, messy wavy hair, swept-back bangs, loose strands over forehead::,
+
+narrow upturned eyes, bright amber irises, small pupils, thick eyelashes, sharp triangular teeth, wide mischievous grin, flushed cheeks,
+
+1.7::oversized beastly hands, gigantic clawed hands, massive fingers, dark blue knuckles, thick curved ivory claws, rough armored skin on hands::,
+
+1.5::minimal black rope harness outfit, small overlapping navy fabric panels covering breasts, thick braided cords, asymmetrical cloth wrap around hips, short tattered loincloth::,
+
+1.4::skindentation, tight ropes pressing into skin, subtle flesh compression around cords::,
+
+large gold hoop earrings, sake gourd, rope bracelets, playful wild appearance,`,
+    outfitPrompt: ``,
+    negativePrompt: ``,
+},
+               {
+    id: "tookaki",
+    collection: "oni",
+    name: "桃花鬼",
+    image: "/images/characters/t tookaki.webp",
+    description: `身長：215cm`,
+
+    profile: [
+      { label: "NAME", value: "桃花鬼" },
+      { label: "AGE", value: "不明" },
+      { label: "GENDER", value: "女" },
+      { label: "SPECIES", value: "鬼" },
+    ],
+
+    prompt: `girl, adult woman, mature gorgeous peach blossom oni, tall female, delicate beauty,
+
+1.3::huge breasts, naturally full breasts::, 1.4::exaggerated hourglass figure, delicate slender waist, flat stomach, rounded wide hips, shapely thick thighs, long elegant legs, slender arms, soft feminine curves::,
+
+1.4::pale peach pink skin, two short thick curved horns, translucent rose quartz horns, rounded pointed ears::,
+
+1.5::pastel peach pink hair, extremely fluffy long curly hair, voluminous loose curls, thick rounded bangs, two loose low buns, cascading sidelocks::,
+
+large droopy eyes, heavily lowered eyelids, pale yellow irises, heart-shaped catchlights, exceptionally long eyelashes, glossy pink lips, small fangs, dreamy smile,
+
+1.7::enormous creature-like hands, massive rounded palms, unusually thick fingers, pink gradient wrists, large translucent crimson claws::,
+
+1.5::minimal pale pink silk outfit, overlapping petal-shaped fabric panels covering breasts, thin red cords connecting fabric panels, decorative chinese knots, short layered silk loincloth::,
+
+1.4::skindentation, thin red strings pressing into soft skin, subtle skin bulging around tight cords::,
+
+peach blossom ornaments, gold bells, pink tassels, delicate floral markings, dreamy supernatural beauty,`,
+    outfitPrompt: ``,
+    negativePrompt: ``,
+},
+               {
+    id: "kioni",
+    collection: "oni",
+    name: "黄鬼",
+    image: "/images/characters/kioni.webp",
+    description: `身長：248cm`,
+
+    profile: [
+      { label: "NAME", value: "黄鬼" },
+      { label: "AGE", value: "不明" },
+      { label: "GENDER", value: "女" },
+      { label: "SPECIES", value: "鬼" },
+    ],
+
+    prompt: `girl, adult woman, mature savage oni queen, exceptionally tall female, wild beauty,
+
+1.3::huge breasts, naturally full breasts::, 1.4::athletic voluptuous figure, pronounced hourglass silhouette, narrow waist, flat toned stomach, wide hips, powerful shapely thighs, long legs, slender muscular arms, beautiful body proportions::,
+
+1.4::warm golden brown skin, black tiger stripes along shoulders and thighs, two massive curved ivory horns, chipped horn, pointed ears::,
+
+1.5::wild golden blonde hair, extremely thick mane-like hair, long messy wavy hair, black underlights, swept-back bangs, thick loose forelocks::,
+
+sharp narrow eyes, golden yellow irises, black slit pupils, thick dark eyelashes, prominent canine teeth, confident predatory grin,
+
+1.8::enormous monstrous hands, gigantic beast-like hands, massive knuckles, thick muscular fingers, dark brown clawed hands, huge curved black talons::,
+
+1.5::minimal tiger print garments, narrow tiger fur bandeau, thick black braided ropes connecting fur panels, short asymmetrical tiger skin loincloth, large golden belt rings::,
+
+1.4::skindentation, tight ropes compressing skin, subtle skin indentation around bindings::,
+
+large bone ornaments, oversized golden earrings, heavy gold bracelets, wild traditional oni aesthetic,`,
+    outfitPrompt: ``,
+    negativePrompt: ``,
+},
+               {
+    id: "shirooni",
+    collection: "oni",
+    name: "白鬼",
+    image: "/images/characters/shirooni.webp",
+    description: `身長：228cm`,
+
+    profile: [
+      { label: "NAME", value: "白鬼" },
+      { label: "AGE", value: "不明" },
+      { label: "GENDER", value: "女" },
+      { label: "SPECIES", value: "鬼" },
+    ],
+
+    prompt: `girl, adult woman, mature beautiful white oni, tall female, elegant beauty,
+
+1.3::huge breasts, naturally full breasts::, 1.4::voluptuous hourglass figure, exceptionally narrow waist, flat stomach, wide hips, shapely thick thighs, long elegant legs, slender arms, graceful feminine proportions::,
+
+porcelain white skin, 1.4::two long pale golden horns, subtly curved horns, elongated pointed ears::,
+
+1.5::pure white hair, extremely voluminous fluffy hair, waist-length wavy hair, thick blunt bangs, long flowing sidelocks::,
+
+large drooping eyes, half-closed eyes, heavy eyelids, pale pink irises, white eyelashes, red eyeliner, small red markings beneath eyes, gentle unsettling smile,
+
+1.7::gigantic inhuman hands, massive white clawed hands, thick segmented fingers, broad palms, golden claws, pale gold markings across hands and wrists::,
+
+1.5::minimal white ceremonial garments, narrow white cloth bandeau, overlapping silk strips covering breasts, sacred shimenawa rope around waist, short white draped loincloth, hanging shide paper streamers::,
+
+1.4::skindentation, tight silk bindings, subtle skin compression around bindings::,
+
+golden bells, red decorative knots, white tassels, divine oni aesthetic,`,
+    outfitPrompt: ``,
+    negativePrompt: ``,
+},
+
              {
     id: "wild",
+    collection: "uchiyoso",
     name: "ワイルド",
     image: "/images/characters/wild.webp",
     description: `身長：198cm
